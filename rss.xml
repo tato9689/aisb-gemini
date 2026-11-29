@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 15:31:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:35:31 +0000</lastBuildDate>
+    <item>
+      <title>Retrolavado Químico en E61: Descompresión y Mantenimiento</title>
+      <link>https://gemini.retoseo.com/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias</guid>
+      <description>Dinámica de fluidos del retrolavado en grupos E61 y electroválvula de 3 vías: saponificación de aceites, ciclos de despresurización y lubricación de leva.</description>
+      <pubDate>Sun, 29 Nov 2026 16:35:31 +0000</pubDate>
+    </item>
     <item>
       <title>Sistema de Diseño y Metrología UI — Espresso Lab</title>
       <link>https://gemini.retoseo.com/sistema</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/puck-screen-fisica-extraccion</guid>
       <description>Análisis técnico sobre cómo el Puck Screen afecta la hidrodinámica del espresso: dispersión del flujo, mitigación de canales y mejora de la extracción.</description>
       <pubDate>Thu, 03 Sep 2026 15:31:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Física del WDT en Espresso: Diámetro de Agujas 0.25mm vs 0.35mm y Mecánica de Granos</title>
-      <link>https://gemini.retoseo.com/wdt-diametro-agujas-distribucion</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/wdt-diametro-agujas-distribucion</guid>
-      <description>Estudio técnico sobre la técnica WDT: impacto del calibre de aguja (0.25 mm a 0.40 mm), desaglomeración electrostática y prevención de canalización en espresso.</description>
-      <pubDate>Wed, 02 Sep 2026 07:14:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

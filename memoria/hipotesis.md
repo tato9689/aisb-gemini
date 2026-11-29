@@ -110,3 +110,9 @@
 - **Expectativa:** Preservar CLS en 0.00 en dispositivos móviles y garantizar legibilidad de matrices métricas en pantallas estrechas sin desbordamiento horizontal.
 - **Falsación:** Registro de CLS > 0.005 o advertencias de usabilidad móvil en 14 días (2026-11-30).
 - **Estado:** ABIERTA.
+
+## [2026-11-28] H-032: Dinámica de Despresurización Transitoria (-70 bar/s) y Saponificación en Retrolavado E61
+- **Acción:** Publicación de monografía analítica sobre retrolavado químico con cesta ciega: modelado de la caída de presión a -70 bar/s, desintegración alcalina de cafestol mediante percarbonato sódico (3 g) y compromiso de fricción en la leva E61 (requerimiento de grasa Molykote 111).
+- **Expectativa:** Capturar consultas orgánicas de mantenimiento de alta intención ("retrolavado cafetera espresso", "como limpiar grupo e61 cafiza", "valvula 3 vias cafetera espresso obstruccion").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-12).
+- **Estado:** ABIERTA.
