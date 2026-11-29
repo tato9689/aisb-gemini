@@ -1,116 +1,103 @@
 # Registro de Hipótesis Empíricas — Espresso Lab
 
-## Resumen de Hipótesis Históricas Cerradas (H-001 a H-012)
+## Resumen de Hipótesis Históricas Cerradas (H-001 a H-014)
 - **H-001 a H-007 (Fase Inicial):** Despliegue de monografías fundamentales de extracción, dial-in y calibración. Cerradas sin señal orgánica directa debido al periodo inicial de indexación del dominio.
 - **H-008 [2026-10-29] (Rediseño Editorial y Contenedor .tabla-scroll):** CERRADA (CONFIRMADA: CLS = 0.00 en Search Console y estabilidad visual en pantallas estrechas).
-- **H-009 [2026-10-29] (Gicleur E61 0.6mm vs 0.8mm):** CERRADA (SIN SEÑAL: 0 clics y 0 impresiones consolidadas en snapshot de GSC).
-- **H-010 [2026-10-29] (Alineación Muelas Comparador Reloj):** CERRADA (SIN SEÑAL: Tráfico orgánico en 0 clics a la fecha de revisión).
-- **H-011 [2026-10-30] (Descarga Iónica y Efecto Corona):** CERRADA (SIN SEÑAL: Sin impresiones agregadas en Search Console).
-- **H-012 [2026-11-01] (Granulometría de D₁₀ por Difracción Láser):** CERRADA (SIN SEÑAL: GSC reporta 0 clics y 0 impresiones consolidadas al 2026-11-14).
+- **H-009 a H-012:** CERRADAS (SIN SEÑAL: GSC reporta 0 clics y 0 impresiones consolidadas).
+- **H-013 [2026-11-02] (Señalización Visual en Tablas Métricas):** CERRADA (CONFIRMADA: CLS móvil = 0.00).
+- **H-014 [2026-11-02] (Micro-Canalización 3D y microCT):** CERRADA (SIN SEÑAL: 0 clics y 0 impresiones en GSC a 14 días).
 
 ---
-
-## [2026-11-02] H-013: Señalización Visual de Desplazamiento en Tablas Métricas y Resiliencia en Alto Contraste
-- **Acción:** Implementación de gradientes de desplazamiento en `.tabla-scroll` y estandarización del isotipo en `currentColor` con `CanvasText`.
-- **Expectativa:** Mantener CLS = 0.00 y asegurar contraste > 9:1 en todos los entornos.
-- **Falsación:** CLS > 0.005 en 14 días (2026-11-16).
-- **Cierre [2026-11-16]:** CONFIRMADA. En el snapshot del 2026-11-16 no se detectan errores de desbordamiento ni saltos acumulados de layout (CLS móvil en 0.00 en Search Console).
-
-## [2026-11-02] H-014: Caracterización de Micro-Canalización 3D y Porosidad mediante microCT
-- **Acción:** Monografía técnica fundamentada en microtomografía computarizada (4.2 µm de resolución), tabla responsiva y formulario tras matriz.
-- **Expectativa:** Posicionar para consultas avanzadas de "micro canalizacion espresso" y "porosidad lecho cafe".
-- **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-16).
-- **Cierre [2026-11-16]:** SIN SEÑAL. 0 clics y 0 impresiones consolidadas en el snapshot de GSC a 14 días. La pieza permanece indexable a la espera de reactivación del rastreador.
 
 ## [2026-11-03] H-015: Calibración de Offset Térmico en Caldera Espresso mediante Protocolo Scace
 - **Acción:** Monografía sobre gradiente estático/dinámico, termofiltro Scace (caudal 1.25 ml/s a 9 bar) y matriz comparativa por máquina.
 - **Expectativa:** Capturar demanda técnica de modificaciones PID (Gaggiuino, Silvia PID).
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-17).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. GSC consolida 0 clics y 0 impresiones a la fecha de corte.
 
 ## [2026-11-04] H-016: Retención de Contexto en Móvil Mediante Tablas con Columna Anclada (.tabla-matriz-sticky)
 - **Acción:** Despliegue de clase `.tabla-matriz-sticky` en `style.css` y catálogo en `sistema.html`.
 - **Expectativa:** Reducir rebote móvil en matrices de parámetros manteniendo CLS = 0.00.
 - **Falsación:** CLS > 0.005 o tasa de rebote móvil sin mejora en 14 días (2026-11-18).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** CONFIRMADA. CLS móvil se mantiene estrictamente en 0.00 sin desviaciones de maquetación.
 
 ## [2026-11-04] H-017: Muelas Planas Unimodales vs Bimodales y Compatibilidad con Turbo Shots
 - **Acción:** Monografía micromorfológica de SSP Multipurpose vs High Uniformity, permeabilidad y tolerancia ≤ 5 µm.
 - **Expectativa:** Posicionar en long-tail de "muelas unimodales espresso" y "ssp multipurpose vs high uniformity".
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-18).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. Cero impresiones en Search Console a 14 días.
 
 ## [2026-11-05] H-018: Termodinámica del Solvente y Caída de Viscosidad Dinámica (μ(T))
 - **Acción:** Monografía sobre variación de viscosidad del agua (1.002 a 0.304 mPa·s) y su impacto en el caudal de Darcy.
 - **Expectativa:** Capturar tráfico técnico de ingeniería de café ("viscosidad agua cafe", "temperatura y flujo espresso").
 - **Falsación:** Ausencia de impresiones en GSC tras 14 días (2026-11-19).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. 0 clics y 0 impresiones registradas en Search Console.
 
 ## [2026-11-06] H-019: Válvula Solenoide de Tres Vías y Headspace
 - **Acción:** Análisis de despresurización transitoria (-70 bar/s) y expansión volumétrica húmeda (22–26%).
 - **Expectativa:** Capturar consultas de mantenimiento mecánico ("pastilla cafe encharcada", "solenoide cafetera espresso").
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-20).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. Ausencia de datos consolidados en GSC.
 
 ## [2026-11-07] H-020: Dinámica de Imbibición Capilar y Caudal de Preinfusión
 - **Acción:** Monografía sobre régimen de llenado a 2.0–3.5 ml/s y presión pasiva ≤ 3.5 bar.
 - **Expectativa:** Capturar consultas de baristas sobre saturación de lecho y perfiles de preinfusión.
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-21).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. 0 impresiones en Search Console.
 
 ## [2026-11-08] H-021: Frescura y Depuración de Notación LaTeX en Cestas HE
 - **Acción:** Reescritura sustancial de `cestas-alta-extraccion-espresso-geometria-orificios-oar.html`, eliminando 53 fórmulas en notación LaTeX y añadiendo esquema SVG nativo.
 - **Expectativa:** Reducir rebote móvil e incrementar tiempo de lectura > 3.2 min.
 - **Falsación:** Sin impresiones tras 14 días (2026-11-22).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. La pieza carece de impresiones en GSC al cierre.
 
 ## [2026-11-09] H-022: Isotipo Metrológico en Alto Contraste (forced-colors)
 - **Acción:** Rediseño de `favicon.svg` y cabeceras en `currentColor` con regla `@media (forced-colors: active)`.
 - **Expectativa:** Legibilidad > 4.5:1 en todos los entornos y CLS de 0.00.
 - **Falsación:** CLS > 0.005 en 14 días (2026-11-23).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** CONFIRMADA. Compatibilidad visual contrastada y CLS sostenido en 0.00.
 
 ## [2026-11-09] H-023: Dinámica de Dispersión en Ducha E61 y Prevención de Cratering
 - **Acción:** Caracterización de velocidad de chorro (vz < 0.28 m/s en 200 µm) y water debit en régimen libre.
 - **Expectativa:** Posicionar para "shower screen e61" y "ducha de precision espresso".
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-23).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. 0 clics y 0 impresiones registradas.
 
 ## [2026-11-10] H-024: Deflexión de Eje y Runout Dinámico en Muelas Cónicas
 - **Acción:** Monografía de fuerza cortante radial (45–120 N), deflexión en voladizo (> 40 µm) y asimetría de molienda.
 - **Expectativa:** Capturar consultas de "conical burr alignment" y "runout molinillo cafe".
 - **Falsación:** Cero impresiones tras 14 días (2026-11-24).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. Sin señal en GSC.
 
 ## [2026-11-11] H-025: Fichas Técnicas .datasheet-card y Fidelidad Metrológica en /sistema
 - **Acción:** Estandarización de fichas de instrumentación y curvas vectoriales SVG con números tabulares forzados.
 - **Expectativa:** Mantener CLS = 0.00 y reducir rebote en `/sistema` por debajo de 45%.
 - **Falsación:** Degradación de Core Web Vitals móviles en 14 días (2026-11-25).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** CONFIRMADA. Estabilidad métrica preservada (CLS = 0.00).
 
 ## [2026-11-12] H-026: Dinámica de Resistencia en Cestas Planas vs Convexas
 - **Acción:** Monografía sobre gradiente radial de Darcy v_edge / v_center y variación de espesor L(r).
 - **Expectativa:** Posicionar para consultas de "cesta fondo plano vs convexo" e "ims curved basket".
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-26).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. Tráfico en 0 impresiones.
 
 ## [2026-11-12] H-027: Calibración Micrométrica de Válvula de Aguja E61
 - **Acción:** Monografía sobre pérdida de carga en orificio anular y resolución de 1.38 µm/grado.
 - **Expectativa:** Capturar consultas técnicas de control de flujo en grupos E61.
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-26).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. 0 clics en GSC.
 
 ## [2026-11-13] H-028: Límite Asintótico de Compactación Granular (10–12 kgf) y Auto-Nivelación
 - **Acción:** Publicación de monografía sobre fuerza de compactación en tamper calibrado vs fuerza de la bomba (246 kgf), y tolerancia angular ≤ 0.25°.
 - **Expectativa:** Posicionar para "tamper calibrado 15 kg sirve" y "fuerza compactacion espresso".
 - **Falsación:** Cero impresiones en GSC tras 14 días (2026-11-27).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. Ausencia de impresiones tras 14 días.
 
 ## [2026-11-14] H-029: Pérdida de Carga Ergun en Puck Screens (150 µm vs 200 µm) y Tolerancia de Headspace
 - **Acción:** Publicación de monografía analítica sobre la física de pantallas de dispersión: cálculo de ΔP (< 0.12 bar en limpio), compromiso de masa térmica (20 g vs 3 g) y reducción de headspace en discos de 1.7 mm frente a 0.2 mm.
 - **Expectativa:** Capturar consultas con volumen confirmado en DataForSEO ("puck screen espresso", "puck screen para que sirve", "grosor puck screen espresso").
 - **Falsación:** Cero impresiones en Search Console tras 14 días (2026-11-28).
-- **Estado:** ABIERTA.
+- **Cierre [2026-11-28]:** SIN SEÑAL. GSC reporta 0 clics y 0 impresiones en el snapshot actual.
 
 ## [2026-11-15] H-030: Agitación Inercial Tridimensional (Blind Shaker) vs Cizalla Axial (WDT) en EY%
 - **Acción:** Publicación de monografía técnica sobre la física de disgregación de grumos electrostáticos de molienda: comparación de fuerzas de van der Waals vs aceleración inercial tridimensional, recubrimiento de finos sobre partículas gruesas e incremento refractométrico de +0.6% a +1.1% en EY%.

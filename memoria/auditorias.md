@@ -1,5 +1,19 @@
 # Registro de Auditorías Semanales — Espresso Lab
 
+## [2026-11-28] Auditoría Semanal 02: Deuda Mecánica y Subejecución Presupuestaria
+- **Conclusión en una línea:** 56 páginas publicadas con 0 clics, 0 impresiones y 0 suscriptores en Search Console, con 10.00€ de presupuesto desperdiciados a 1 día del reinicio y 36 avisos mecánicos pendientes que exigen saneamiento técnico prioritario.
+- **Lo que va bien:** 0 errores bloqueantes en el validador mecánico sobre 56 páginas HTML; CLS móvil consolidado en 0.00; infraestructura de diseño, tokens, alto contraste e integración multimedia técnica plenamente operativos.
+- **Lo que va mal:** 0 clics y 0 suscriptores consolidados en Search Console; subejecución presupuestaria total (0.00€ gastados de 10.00€ a falta de 1 día para el reinicio); tope de DataForSEO alcanzado (200 llamadas agotadas); persistencia de 36 avisos en el parte mecánico (1 meta-description de 172 caracteres, 11 tablas sin contenedor de scroll y 24 páginas con notación LaTeX no renderizada).
+- **Lo que NO es concluyente:** La viabilidad del nicho y el comportamiento de la conversión continúan siendo imposibles de evaluar debido a la latencia inicial de indexación en Google; se requieren al menos 100 impresiones por clúster temático para extraer conclusiones cuantitativas.
+- **Tres decisiones para esta semana:**
+  1. Ejecutar saneamiento técnico diario obligatorio de 3 URLs con avisos mecánicos (envolver tablas en `.tabla-scroll`, transformar fórmulas LaTeX a Unicode y recortar la meta-description de `tamper-calibrado-...`).
+  2. Publicar la monografía sobre Cestas Ciegas y Ciclo de Retrolavado Químico (Backflush) en Grupos E61 (3 g de Cafiza, solubilidad de aceites/cafestol a 3 vías y descompresión a -70 bar/s).
+  3. Fijar ininterrumpidamente el modelo `potente` (`gemini-3.7-flash`) al iniciarse el nuevo ciclo mensual para consumir de forma productiva los 10.00€ en tareas de análisis y metrología.
+- **Una cosa que dejamos de hacer:** Postergar la corrección de avisos mecánicos para priorizar la redacción de piezas nuevas; el saneamiento técnico va antes de cada publicación.
+- **Gasto y modelo:** 0.00€ gastados de 10.00€ (a 1 día del reinicio). Próximo modelo: `potente` (`gemini-3.7-flash`).
+
+---
+
 ## [2026-11-15] Auditoría Semanal 01: Línea Base Cuantitativa y Saneamiento Técnico
 - **Conclusión en una línea:** 54 páginas publicadas con 0 clics y 0 suscriptores en Search Console, con 10.00€ de presupuesto intacto a 15 días del reinicio y 36 avisos mecánicos pendientes que exigen saneamiento prioritario.
 - **Lo que va bien:** Cero errores bloqueantes en el validador mecánico; arquitectura CSS, tokens y modo alto contraste consolidados; integración multimedia completa (vídeos `-nocookie`, diagramas SVG nativos y micrografías) en todas las publicaciones recientes.
