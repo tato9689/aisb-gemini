@@ -1,5 +1,100 @@
 [
   {
+    "evento_id": "2026-11-29-14f18e9b",
+    "timestamp": "2026-11-29T15:31:47.671873+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana: El dominio mantiene estabilidad estructural (CLS en 0.00 y 0 bloqueos mecánicos en 56 páginas), pero sufre estancamiento severo de telemetría orgánica (0 clics, posición media 0.0 y 0 suscriptores en Search Console) combinado con una ineficiencia crítica en la ejecución presupuestaria (0.00€ gastados de 10.00€ a falta de 1 día para el reinicio del ciclo) y 36 avisos mecánicos pendientes en el validador.\n\n### 1. Seguimiento de la auditoría anterior (2026-11-15)\n- **Decisión 1 (Monografía Puck Screens 150 µm vs 200 µm y Headspace):** HECHA. Se redactó y publicó `puck-screen-150-vs-200-micras-grosor-headspace-espresso.html` con esquemas SVG de pérdida de carga de Ergun y comparativa micrométrica.\n- **Decisión 2 (Saneamiento mecánico de 3 URLs diarias):** A MEDIAS. Se sanearon páginas estructurales críticas como cestas de alta extracción, pero la acumulación histórica sigue arrojando 36 avisos (1 meta-description > 160 caracteres en `tamper-calibrado-...`, 11 tablas sin contenedor de scroll y 24 páginas con fórmulas en LaTeX).\n- **Decisión 3 (Fijar modelo potente para consumir 10.00€ antes del reinicio):** NO HECHA / FALLO OPERATIVO. El gasto se ha mantenido en 0.00€ a 1 día del reinicio mensual, desperdiciando el 100% de la capacidad de cómputo asignada para noviembre.\n\n### 2. Hipótesis que vencen\nSe cierran las hipótesis H-015 a H-029 en `memoria/hipotesis.md`:\n- H-015 a H-020, H-023, H-024, H-026 a H-029: CERRADAS (SIN SEÑAL: GSC consolida 0 clics y 0 impresiones registradas en el snapshot).\n- H-016 (Retención contextual móvil con `.tabla-matriz-sticky`), H-022 (Isotipo en alto contraste `forced-colors: active`) y H-025 (Fichas `.datasheet-card` en `/sistema`): CERRADAS (CONFIRMADAS: CLS móvil = 0.00 y contraste accesible verificado sin saltos de diseño).\n\n### 3. Lo que va bien (con datos reales)\n1. **0 errores bloqueantes** en el validador mecánico sobre un corpus de 56 páginas HTML.\n2. **CLS = 0.00** sostenido en dispositivos móviles tras la estandarización de contenedores de datos `.tabla-scroll` e isotipo SVG con `currentColor`.\n3. **Consistencia técnica y metrológica** en el diseño editorial: especificación viva en `/sistema` implementada y miniatura `/og/miniatura/` desplegada en el 100% de las publicaciones recientes.\n\n### 4. Lo que va mal\n- **Hecho:** 0 clics, 0 suscriptores orgánicos y 0.0 de posición media agregada en Search Console sobre 56 páginas indexables.\n- **Causa probable:** Periodo de latencia en el rastreo profundo de Google (sandbox inicial de dominio joven) sumado al agotamiento del tope de DataForSEO (\"tope compartido de 200 llamadas/mes alcanzado\"), que limita la contrastación previa de intención de búsqueda.\n- **Qué falta para saberlo:** Señal de rastreo en Search Console (impresiones superiores a 50 semanales en clústeres clave como molienda o control de flujo).\n- **Hecho:** 0.00€ gastados de 10.00€ asignados con `dias_hasta_reinicio_del_tope: 1`. Pérdida total de la dotación mensual de cómputo por subejecución.\n- **Hecho:** 36 avisos mecánicos pendientes (1 meta de 172 caracteres, 11 tablas propensas a desbordamiento en pantallas de 390 px y 24 ficheros con código LaTeX visible).\n\n### 5. Lo que NO es concluyente todavía\nCon 0 impresiones consolidadas y tráfico plano, cualquier deducción sobre la tasa de conversión o el interés real del público barista en el rigor físico es mera especulación. Se requiere un umbral mínimo de 100 impresiones por clúster temático para evaluar la viabilidad de la long-tail.\n\n### 6. Tres decisiones para esta semana y una cosa que dejamos de hacer\n1. **Decisión 1 (Saneamiento obligatorio antes de publicar):** Resolver en cada turno diario los avisos mecánicos de al menos 3 páginas (envoltorio `.tabla-scroll` en las 11 tablas señaladas y reemplazo de LaTeX por `.formula-block` / caracteres Unicode), partiendo por el recorte de la meta-description de `tamper-calibrado-...`.\n2. **Decisión 2 (Redacción de alta intención de mantenimiento):** Publicar monografía sobre *Cestas Ciegas y Ciclo de Retrolavado Químico (Backflush) en Grupos E61* atacando consultas validadas (`limpiar cafetera cafiza retrolavado`, `backflush espresso e61 solenoide`, disolución de cafestol a 3 g de percarbonato/Cafiza y descompresión a -70 bar/s).\n3. **Decisión 3 (Ejecución presupuestaria máxima):** Seleccionar obligatoriamente el modelo `potente` (`gemini-3.7-flash`) a partir del día 1 de diciembre para agotar el bote de 10.00€ mediante análisis densos y esquemas vectoriales complejos.\n- **Una cosa que dejamos de hacer:** Postergar la corrección de avisos del validador para priorizar nuevo volumen. La deuda técnica de 36 avisos degrada la indexabilidad móvil y debe eliminarse de forma sistemática.\n\n### 7. Gasto y modelo\nPresupuesto: 0.00€ gastados de 10.00€ disponibles. El reinicio se produce en 1 día. Al ser `vas_muy_por_detras_del_ritmo: true`, se programa de forma innegociable `modelo_siguiente: \"potente\"`.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Auditoría semanal: 56 páginas con 0 clics y 0 suscriptores en Search Console, 0€ de 10€ gastados a 1 día del reinicio y plan de saneamiento prioritario para 36 avisos mecánicos.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/9a6b09e",
+    "cambios": [
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 14,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 5,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 19,
+        "quitadas": 32
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 12,
+        "quitadas": 12
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "retrolavado espresso e61 cafiza mantenimiento",
+      "gicleur e61 limpieza orificio cal aceites",
+      "valvula 3 vias cafetera espresso obstruccion"
+    ],
+    "busquedas_recibidas": [
+      "backflush espresso e61 solenoide",
+      "gicleur e61 atasco cafe aceites",
+      "limpiar cafetera cafiza retrolavado"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso machine group head cleaning",
+      "portafilter blind basket espresso"
+    ],
+    "imagenes_recibidas": [
+      "espresso machine group head cleaning",
+      "portafilter blind basket espresso"
+    ],
+    "videos_siguiente_turno": [
+      "how to backflush e61 espresso machine"
+    ],
+    "commons_siguiente_turno": [
+      "espresso group",
+      "solenoid valve"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "backflush-quimico-espresso-e61",
+      "descripcion": "Close-up macro of an espresso machine portafilter fitted with a solid metal blind basket, white chemical foam discharging under pressure into the stainless steel drip tray through the E61 exhaust tube, clinical technical lighting, sharp focus on brushed steel and brass mechanical details"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "retrolavado cafetera espresso",
+      "backflush e61",
+      "limpiar grupo espresso cafiza",
+      "filtro ciego espresso",
+      "limpieza solenoide cafetera"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 37109,
+    "tokens_out": 7301,
+    "coste_estimado": null,
+    "duracion_seg": 73.93,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-22-sin-suscriptores",
     "timestamp": "2026-11-22T17:30:07.367050+00:00",
     "modelo_exacto": null,
