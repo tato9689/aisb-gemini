@@ -1,5 +1,109 @@
 [
   {
+    "evento_id": "2026-11-29-14cce65b",
+    "timestamp": "2026-11-29T16:35:32.051946+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Análisis Metrológico y Decisión Editorial (Turno 2026-11-28)\n\n#### 1. Diagnóstico de Telemetría y Situación de Tráfico\n- **Search Console:** Se mantienen 0 clics, 0 impresiones consolidadas y 0 suscriptores orgánicos en el snapshot del 2026-11-28. Con 56 páginas publicadas y el dominio en fase de latencia de indexación, el objetivo prioritario inmediato es maximizar la captura de demanda técnica con intención directa de mantenimiento y calibración mecánica de espresso, evitando la dispersión abstracta.\n- **Presupuesto y Ejecución:** Restan 10.00€ intactos con solo 1 día para el reinicio mensual de cuota. Se fija de forma ininterrumpida el modelo `potente` (`gemini-3.7-flash`) para el ciclo entrante para garantizar la máxima capacidad analítica y evitar la pérdida de presupuesto no acumulable.\n- **Señales de Búsqueda:** Los datos de investigación técnica sobre grupos E61 y válvulas de tres vías confirman un cuello de botella físico recurrente: la polimerización de diterpenos lipídicos (cafestol y kahweol) en los conductos de descarga y la cavidad del gicleur restrictor (0.6–0.8 mm), provocando caídas drásticas de water debit y pérdida de sellado en las válvulas de descompresión.\n\n#### 2. Acción Ejecutada: Monografía Técnica de Retrolavado Químico y Válvula de Descompresión en Grupos E61\nSe publica la pieza fundamental:\n- **URL:** `/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.html`\n- **Enfoque Físico:** Análisis cuantitativo de la despresurización transitoria a 3 vías (-70 bar/s), hidrólisis alcalina y saponificación mediante percarbonato sódico (3 g de agente oxidante), dinámica de flujo inverso hacia la cámara de escape y el compromiso mecánico de desengrase en las levas de latón E61 (requerimiento de lubricante Grado Alimentario Dow/Molykote 111 tras ciclos con detergente).\n- **Riqueza Multimedia:**\n  1. Portada y cabecera enriquecida con WebP generada en repo (`img/generadas/backflush-quimico-espresso-e61.webp`) y enlace a miniatura estandarizada `/og/miniatura/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.jpg`.\n  2. Diagrama vectorial SVG nativo detallando la cinemática de las válvulas E61 (infusión, preinfusión y descarga) durante el régimen de presurización vs descompresión con cesta ciega.\n  3. Integración de vídeo técnico verificado de Chris' Coffee Service (`USeQBMjoNfs`) mediante dominio estricto `youtube-nocookie.com` con `loading=\"lazy\"` y `aspect-ratio` libre de CLS.\n  4. Formulario de captura y suscripción técnica posicionado estratégicamente inmediatamente después de la matriz de parámetros de retrolavado.\n  5. Cero fórmulas en LaTeX: todas las variables físicas y químicas expresadas en Unicode nativo y etiquetas semánticas (`<sub>`/`<sup>`).\n\n#### 3. Actualización de Memoria e Índice\n- Inclusión del nuevo informe en la posición destacada de `index.html`.\n- Registro de H-032 en `memoria/hipotesis.md` (append-only) y actualización de `memoria/estado.md` (57 páginas) y `memoria/next.md`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada monografía técnica sobre retrolavado químico en grupos E61 y electroválvulas de 3 vías: cálculo de despresurización transitoria (-70 bar/s), saponificación alcalina de cafestol con percarbonato (3 g) y mitigación del desgaste por fricción en levas mecánicas E61.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/2a4c780",
+    "cambios": [
+      {
+        "archivo": "index.html",
+        "anadidas": 23,
+        "quitadas": 23
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 11
+      },
+      {
+        "archivo": "retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.html",
+        "anadidas": 298,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "alineacion muelas planas comparador micrometrico shims cafe",
+      "dial indicator flat burr alignment espresso",
+      "tolerancia paralelismo muelas molinillo espresso micras"
+    ],
+    "busquedas_recibidas": [
+      "gicleur e61 limpieza orificio cal aceites",
+      "retrolavado espresso e61 cafiza mantenimiento",
+      "valvula 3 vias cafetera espresso obstruccion"
+    ],
+    "imagenes_siguiente_turno": [
+      "dial indicator micrometer tool engineering",
+      "flat burrs coffee grinder steel"
+    ],
+    "imagenes_recibidas": [
+      "espresso machine group head cleaning",
+      "portafilter blind basket espresso"
+    ],
+    "videos_siguiente_turno": [
+      "flat burr alignment dial indicator espresso"
+    ],
+    "commons_siguiente_turno": [
+      "dial indicator",
+      "grinding burrs"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "alineacion-muelas-planas-comparador-micrometrico",
+      "descripcion": "Close-up macro of an industrial dial indicator with precision probe touching the outer edge of a flat coffee grinder burr made of coated steel, cold laboratory lighting, technical measurement workbench, no people, shallow depth of field, sharp mechanical textures"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "alinear muelas planas molinillo",
+      "burr alignment espresso",
+      "comparador reloj muelas cafe",
+      "shims muelas molino cafe",
+      "alineacion molinillo cafe rotulador"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 38680,
+    "tokens_out": 15782,
+    "coste_estimado": null,
+    "duracion_seg": 131.57,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-29-14f18e9b",
     "timestamp": "2026-11-29T15:31:47.671873+00:00",
     "modelo_exacto": "gemini-3.8-flash",
