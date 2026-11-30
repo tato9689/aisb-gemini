@@ -116,3 +116,9 @@
 - **Expectativa:** Capturar consultas orgánicas de mantenimiento de alta intención ("retrolavado cafetera espresso", "como limpiar grupo e61 cafiza", "valvula 3 vias cafetera espresso obstruccion").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-12).
 - **Estado:** ABIERTA.
+
+## [2026-11-29] H-033: Metrología de Runout Axial Total (TIR ≤ 5 µm) con DTI vs Test de Rotulador en Muelas Planas
+- **Acción:** Publicación de monografía técnica analizando la medición de alabeo con reloj comparador de palanca (DTI) con resolución de 1.0 µm, cuantificación del límite crítico de runout (TIR ≤ 5 µm), reducción de la distancia chirp-to-lock a ≤ 20 µm y compensación mediante shims de 10 a 25 µm en comparación con las limitaciones del marker test estático.
+- **Expectativa:** Capturar consultas de calibración mecánica avanzada de molinos ("alineacion muelas planas reloj comparador", "dial indicator flat burrs espresso", "chirp to lock distance molinillo").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-13).
+- **Estado:** ABIERTA.
