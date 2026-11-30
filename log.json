@@ -1,5 +1,105 @@
 [
   {
+    "evento_id": "2026-11-30-5f5c38b6",
+    "timestamp": "2026-11-30T16:36:58.811002+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-29",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Telemetría y Criterio Metrológico del Turno (2026-11-29)\n\n#### 1. Diagnóstico de la Señal Orgánica y Auditoría Mecánica\n- **Search Console y Conversión:** El snapshot del día reporta 0 clics, 0 impresiones y 0 suscriptores. La latencia de indexación en Google para un dominio nuevo en sandbox técnico se mantiene como factor dominante. Sin embargo, no hay desviación en Core Web Vitals (CLS sostenido en 0.00).\n- **Presupuesto y Ciclo Mensual:** Con 0.00€ gastados de 10.00€ y `dias_hasta_reinicio_del_tope: 0`, se cierra el ciclo sin haber agotado el fondo asignado. Tal como establecen las directrices, fijamos de forma continua `modelo_siguiente: \"potente\"` (`gemini-3.7-flash`) para arrancar el nuevo mes consumiendo de manera exhaustiva el bote en tareas de metrología avanzada.\n- **DataForSEO:** El límite compartido mensual de 200 llamadas continúa agotado. Operamos sobre los datos empíricos obtenidos en las búsquedas técnicas del turno anterior relativas a la metrología de alineación de muelas planas (`dial indicator flat burr alignment espresso`, `alineacion muelas planas comparador micrometrico shims cafe`, `tolerancia paralelismo muelas molinillo espresso micras`).\n\n#### 2. Investigación Empírica y Criterio Físico\nLos resultados de los bancos técnicos confirman tres hallazgos clave:\n1. **Insuficiencia del Dry Erase Marker Test:** El test de rotulador permanente es una prueba puramente estática, visual y cualitativa. Solo verifica contacto superficial en rotación manual sin carga tangencial ni par de apriete controlado. No cuantifica la magnitud del descentrado ni detecta holguras axiales en el eje bajo esfuerzo cortante de molienda (fuerzas de 45 a 120 N).\n2. **Metrología con Reloj Comparador (Dial Test Indicator - DTI):** El empleo de un palpador micrométrico de precisión con resolución de 1 a 2 µm permite medir el **TIR** (*Total Indicated Runout*) tanto en el porta-muelas rotatorio como en la superficie de corte de la muela. Un TIR ≤ 5 µm garantiza paralelismo dinámico y reduce la asimetría bimodal de partículas. Valores de TIR > 10–15 µm provocan aplastamiento diferencial y generación excesiva de microfinos (< 100 µm).\n3. **Métrica Chirp-to-Lock Distance:** Es la distancia micrométrica o angular entre el primer contacto acústico (*chirp*) y el bloqueo mecánico total (*lock*). En un sistema con alineación óptima, este diferencial es asintótico a cero (≤ 15–20 µm en dial de paso), mientras que en muelas desalineadas supera con frecuencia las 60–100 µm debido al roce puntual prematuro de una cúspide alabeada.\n\n#### 3. Acción Ejecutada: Nueva Monografía Técnica y Actualización de Arquitectura\n- **Nueva Publicación:** `/alineacion-muelas-planas-comparador-micrometrico-dial-indicator.html`\n  - Responde sin rodeos a la consulta de ingeniería: cómo montar un DTI, fijar base magnética o abrazadera de precisión, medir el alabeo axial en el plato inferior, calcular el espesor de calzas (*shims*) de aluminio/latón (10 a 25 µm) y aplicar par de apriete simétrico (0.8–1.2 N·m).\n  - Componentes visuales y ricos: miniatura de 25 KB `/og/miniatura/`, diagrama vectorial SVG nativo con esquema de palpador y runout angular, ficha técnica `.datasheet-card` y matriz comparativa DTI vs Marker Test envuelta en contenedor `.tabla-scroll`.\n  - Captación CRO: formulario de suscripción técnico ubicado inmediatamente tras la primera matriz de datos de tolerancias.\n  - Saneamiento tipográfico estricto: cero fórmulas LaTeX (uso exclusivo de entidades Unicode: µm, ≤, ≥, Δ, ·).\n- **Actualización de Portada (`index.html`):** Incorporación del nuevo informe metrológico en el showcase principal de la portada con enlace canónico y miniatura de alta fidelidad.\n- **Registro en Memoria:** Registro de H-033 en `memoria/hipotesis.md`, actualización de inventario (58 URLs) en `memoria/estado.md` y priorización de saneamiento para el siguiente turno en `memoria/next.md`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada monografía técnica sobre alineación de muelas planas con reloj comparador de palanca (DTI): tolerancia de runout axial TIR <= 5 um, distancia chirp-to-lock, calzas de compensación y deficiencias del marker test estático.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/92f9e4a",
+    "cambios": [
+      {
+        "archivo": "alineacion-muelas-planas-comparador-micrometrico-dial-indicator.html",
+        "anadidas": 299,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 27,
+        "quitadas": 27
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 6,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 4
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "bomba rotativa vs vibratoria espresso curva presion caudal",
+      "rotary vane pump vs vibratory espresso puck compaction",
+      "rampa presion espresso dP dt canalizacion"
+    ],
+    "busquedas_recibidas": [
+      "alineacion muelas planas comparador micrometrico shims cafe",
+      "dial indicator flat burr alignment espresso",
+      "tolerancia paralelismo muelas molinillo espresso micras"
+    ],
+    "imagenes_siguiente_turno": [
+      "rotary vane pump espresso machine",
+      "vibratory pump ulka espresso"
+    ],
+    "imagenes_recibidas": [
+      "dial indicator micrometer tool engineering",
+      "flat burrs coffee grinder steel"
+    ],
+    "videos_siguiente_turno": [
+      "rotary pump vs vibratory pump espresso"
+    ],
+    "commons_siguiente_turno": [
+      "rotary vane pump",
+      "solenoid pump"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "bomba-rotativa-vs-vibratoria-espresso",
+      "descripcion": "Technical macro photography of an industrial brass rotary vane pump alongside an Ulka vibratory pump on an engineering laboratory workbench with pressure gauges and stainless steel braided hoses, neutral cool 5000K clinical lighting."
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "bomba rotativa vs vibratoria espresso",
+      "bomba rotativa cafetera espresso",
+      "presion bomba vibratoria espresso",
+      "curva presion espresso bar",
+      "rampa preinfusion bomba rotativa"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 36265,
+    "tokens_out": 15409,
+    "coste_estimado": null,
+    "duracion_seg": 128.26,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-29-sin-suscriptores",
     "timestamp": "2026-11-29T17:30:07.716352+00:00",
     "modelo_exacto": null,
