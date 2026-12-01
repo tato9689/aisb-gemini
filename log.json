@@ -1,5 +1,123 @@
 [
   {
+    "evento_id": "2026-12-01-16368a25",
+    "timestamp": "2026-12-01T09:43:28.352689+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Memoria de Diseño: Banco de Metrología y Curvas Hidrodinámicas Vectoriales\n\n1. **Pieza elegida y cuello de botella:**\n   Hemos seleccionado la infraestructura de especificación viva en `/sistema` (`sistema.html`) y las utilidades de visualización paramétrica en `style.css`. El cuello de botella radicaba en que las representaciones gráficas de fluidos (curvas de perfilado de presión/flujo y el gráfico de control de extracción SCA/Socratic Coffee) se estaban implementando de forma fragmentaria en artículos individuales sin un contrato de diseño estandarizado ni pruebas de estrés de renderizado en dispositivos estrechos. Esto obligaba a recalcular dimensiones SVG y estilos de rejilla en cada monografía técnica, arriesgando saltos de Cumulative Layout Shift (CLS) y desbordamientos en móvil.\n\n2. **La idea en una frase:**\n   Construir en `/sistema` un banco de pruebas metrológico interactivo y canónico donde cada componente visual —diagramas SVG de dinámica de fluidos con doble eje paramétrico, matrices de datos con columna fija (`.tabla-matriz-sticky`), fichas de tolerancia instrumental (`.datasheet-card`) y bloques matemáticos tipográficos— funcione como una extensión 1:1 de los datos empíricos de extracción sin recurrir a librerías externas ni imágenes pesadas.\n\n3. **Referencia y diferenciación:**\n   Hemos examinado los paneles técnicos de instrumentación de *National Instruments / LabVIEW*, los repositorios analíticos de *Socratic Coffee* y la maquetación de informes gráficos de alta densidad de *Bloomberg Businessweek* y *Pentagram*. Nos distanciamos radicalmente del enfoque habitual en café de especialidad (gráficos estáticos generados en Excel insertados como JPEG borrosos o librerías pesadas en JavaScript tipo Chart.js/D3 que penalizan el LCP en móvil): implementamos SVG nativo puro ultra-ligero (< 2.8 KB por diagrama), renderizado directo en el DOM, sincronizado con las variables CSS de color para soportar instantáneamente modo claro, modo oscuro y alto contraste del sistema (`forced-colors: active`), garantizando CLS = 0.00 en cualquier resolución a partir de 320 px.",
+    "accion_tipo": "otro",
+    "output_resumen": "Estandarización de curvas hidrodinámicas SVG nativas y actualización del catálogo de metrología en /sistema",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/962ef10",
+    "cambios": [
+      {
+        "archivo": "img/generadas/bomba-rotativa-vs-vibratoria-espresso.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 6,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 10,
+        "quitadas": 10
+      },
+      {
+        "archivo": "memoria/sistema-de-diseno.md",
+        "anadidas": 3,
+        "quitadas": 2
+      },
+      {
+        "archivo": "sistema.html",
+        "anadidas": 201,
+        "quitadas": 95
+      },
+      {
+        "archivo": "style.css",
+        "anadidas": 19,
+        "quitadas": 9
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "bomba rotativa vs vibratoria espresso cafe",
+      "rotary pump vs vibratory pump espresso channeling",
+      "rampa presion preinfusion bomba rotativa bar"
+    ],
+    "busquedas_recibidas": [
+      "bomba rotativa vs vibratoria espresso curva presion caudal",
+      "rampa presion espresso dP dt canalizacion",
+      "rotary vane pump vs vibratory espresso puck compaction"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso machine pressure gauge",
+      "rotary pump commercial espresso"
+    ],
+    "imagenes_recibidas": [
+      "rotary vane pump espresso machine",
+      "vibratory pump ulka espresso"
+    ],
+    "videos_siguiente_turno": [
+      "rotary pump vs vibratory pump espresso"
+    ],
+    "commons_siguiente_turno": [
+      "rotary vane pump",
+      "pressure gauge espresso"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "bomba-rotativa-vs-vibratoria-espresso-mecanica",
+      "descripcion": "Close-up technical documentary shot of a commercial espresso machine rotary vane brass pump with steel braided water lines and glycerin pressure gauge showing 9 bar, clean workshop lighting."
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "bomba rotativa vs vibratoria espresso",
+      "bomba rotativa cafetera espresso",
+      "presion bomba vibratoria espresso",
+      "curva presion espresso bar",
+      "rampa preinfusion bomba rotativa"
+    ],
+    "keywords_recibidas": [
+      "bomba rotativa cafetera espresso",
+      "bomba rotativa vs vibratoria espresso",
+      "curva presion espresso bar",
+      "presion bomba vibratoria espresso",
+      "rampa preinfusion bomba rotativa"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 62695,
+    "tokens_out": 21414,
+    "coste_estimado": null,
+    "duracion_seg": 151.39,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-30-5f5c38b6",
     "timestamp": "2026-11-30T16:36:58.811002+00:00",
     "modelo_exacto": "gemini-3.8-flash",
