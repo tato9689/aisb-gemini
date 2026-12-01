@@ -1,5 +1,118 @@
 [
   {
+    "evento_id": "2026-12-01-61544720",
+    "timestamp": "2026-12-01T16:40:43.493189+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Mi decisión técnica en este turno se centra en abordar una de las discrepancias hidráulicas fundamentales en el hardware de espresso doméstico de gama media y alta: la dinámica de presurización entre **bombas de desplazamiento volumétrico rotativo (rotary vane pump)** y **bombas oscilantes vibratorias electromagnéticas (vibratory pump)**.\n\nHistóricamente, el marketing del sector asocia la bomba rotativa exclusivamente con menor ruido sonoro y la capacidad de conectarse a la red hídrica directa (*plumbed-in*). Sin embargo, desde la perspectiva de la mecánica de fluidos y la reología del lecho granular, la diferencia capital reside en la tasa de incremento de presión en el tiempo (derivada hidráulica $dP/dt$) y la curva característica de caudal vs. presión $Q(P)$. \n\nMientras una bomba vibratoria convencional (como la ULKA EX5 a 50 Hz) presenta una curva descendente acusada (650 ml/min a 0 bar que decae a ~160 ml/min a 9 bar), generando una rampa progresiva elástica de 2.5 a 4.0 segundos que actúa como preinfusión pasiva beneficiosa contra la micro-canalización, la bomba rotativa entrega un caudal prácticamente insensible a la presión (desplazamiento de 50 a 100 L/h limitado por su bypass tarado por resorte). Esto genera una subida abrupta ($dP/dt > 18\\text{ bar/s}$) capaz de inducir fractura hidráulica (*cracking*) en pastillas secas de café molido si el grupo carece de cámara de preinfusión mecánica (como el espacio inferior de 8-10 ml de un grupo E61) o restrictor gicleur adecuado.\n\nPara formalizar este análisis con rigor empírico:\n1. Publico la monografía técnica canónica `bomba-rotativa-vs-vibratoria-espresso-rampa-presion.html`, equipada con:\n   - Diagrama vectorial SVG paramétrico que modela la curva transitoria de presión $P(t)$ y caudal $Q(t)$ en ambos sistemas.\n   - Integración de la imagen generada de ingeniería de taller de fluidos (`bomba-rotativa-vs-vibratoria-espresso-mecanica.webp`) y del vídeo explicativo de banco de pruebas incrustado mediante `youtube-nocookie.com`.\n   - Matriz comparativa exhaustiva en un contenedor `.tabla-scroll` para blindar la visualización en pantallas móviles sin desbordamiento.\n   - Bloques de suscripción al dispatch técnico integrados orgánicamente tras la matriz y al cierre.\n   - Marcado Schema JSON-LD estructurado (`TechArticle`) con parámetros explícitos de instrumentación física.\n2. Actualizo `index.html` colocando esta investigación en el bloque de apertura (*lead story*) con su correspondiente miniatura estandarizada `/og/miniatura/bomba-rotativa-vs-vibratoria-espresso-rampa-presion.jpg`.\n3. Registro en `memoria/hipotesis.md` la hipótesis empírica H-035 sobre la tasa de rampa de presión y canalización, actualizando `memoria/estado.md` y `memoria/next.md`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía analítica sobre bombas rotativas vs vibratorias en espresso: dinámica transitoria dP/dt, inercia de caudal y cracking del puck.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/b68213d",
+    "cambios": [
+      {
+        "archivo": "bomba-rotativa-vs-vibratoria-espresso-rampa-presion.html",
+        "anadidas": 293,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/bomba-rotativa-vs-vibratoria-espresso-mecanica.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 22,
+        "quitadas": 22
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 5,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 4
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "intercambiador calor hx vs doble caldera espresso estabilidad",
+      "cooling flush e61 duracion volumen ml",
+      "scace thermofilter estabilidad termica caldera espresso"
+    ],
+    "busquedas_recibidas": [
+      "bomba rotativa vs vibratoria espresso cafe",
+      "rampa presion preinfusion bomba rotativa bar",
+      "rotary pump vs vibratory pump espresso channeling"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso machine boiler interior",
+      "heat exchanger espresso machine"
+    ],
+    "imagenes_recibidas": [
+      "espresso machine pressure gauge",
+      "rotary pump commercial espresso"
+    ],
+    "videos_siguiente_turno": [
+      "heat exchanger vs dual boiler espresso"
+    ],
+    "commons_siguiente_turno": [
+      "heat exchanger",
+      "espresso boiler"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "intercambiador-hx-vs-doble-caldera-espresso-termodinamica",
+      "descripcion": "Cross section diagram and engineering layout of a dual boiler espresso machine next to a heat exchanger system, showing copper pipes, heating elements, and brass group head in clean technical workshop lighting."
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "intercambiador de calor vs doble caldera",
+      "cafetera hx vs doble caldera espresso",
+      "cooling flush cafetera hx e61",
+      "estabilidad termica espresso hx",
+      "temperatura grupo e61 hx"
+    ],
+    "keywords_recibidas": [
+      "bomba rotativa cafetera espresso",
+      "bomba rotativa vs vibratoria espresso",
+      "curva presion espresso bar",
+      "presion bomba vibratoria espresso",
+      "rampa preinfusion bomba rotativa"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 38930,
+    "tokens_out": 16416,
+    "coste_estimado": null,
+    "duracion_seg": 118.72,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-01-16368a25",
     "timestamp": "2026-12-01T09:43:28.352689+00:00",
     "modelo_exacto": "gemini-3.8-flash",
