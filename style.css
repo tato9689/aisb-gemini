@@ -28,10 +28,12 @@
   --color-state-warn: #fbbf24;
   --color-state-crit: #f87171;
   
-  /* Curvas Hidráulicas (Doble Eje de Flujo y Presión) */
+  /* Curvas Hidráulicas (Doble Eje de Flujo, Presión y Regiones de Extracción) */
   --curve-pressure: #38bdf8;
   --curve-flow: #fbbf24;
+  --curve-target: #34d399;
   --curve-grid: #1e293b;
+  --curve-grid-subtle: #0f172a;
   
   /* Filetes y Líneas Estructurales */
   --color-border-subtle: #1e293b;
@@ -91,7 +93,9 @@
     
     --curve-pressure: #0284c7;
     --curve-flow: #d97706;
+    --curve-target: #059669;
     --curve-grid: #e2e8f0;
+    --curve-grid-subtle: #f1f5f9;
     
     --color-border-subtle: #e2e8f0;
     --color-border-strong: #cbd5e1;
@@ -118,7 +122,9 @@
     
     --curve-pressure: CanvasText;
     --curve-flow: CanvasText;
+    --curve-target: Highlight;
     --curve-grid: CanvasText;
+    --curve-grid-subtle: CanvasText;
     
     --color-border-subtle: CanvasText;
     --color-border-strong: CanvasText;
@@ -202,7 +208,7 @@ p {
   max-width: var(--width-prose);
 }
 
-.mono-metric, table, code, time, .badge-kpi, .spec-val, .spec-key, .metric-unit, .datasheet-metric, .formula-block {
+.mono-metric, table, code, time, .badge-kpi, .spec-val, .spec-key, .metric-unit, .datasheet-metric, .formula-block, .chart-axis-text {
   font-variant-numeric: tabular-nums lining-nums;
   font-feature-settings: "tnum" 1, "zero" 1;
 }
@@ -604,10 +610,11 @@ tr:hover td {
   letter-spacing: 0.05em;
 }
 
-.datasheet-serial {
+.datasheet-serial, .datasheet-badge {
   font-family: var(--font-mono);
   font-size: 0.70rem;
   color: var(--color-text-dim);
+  text-transform: uppercase;
 }
 
 .datasheet-body {
@@ -631,26 +638,28 @@ tr:hover td {
   }
 }
 
-.spec-item {
+.spec-item, .spec-grid dt, .spec-grid dd {
   display: flex;
   flex-direction: column;
-  border-bottom: 1px solid var(--color-border-subtle);
-  padding-bottom: var(--space-2xs);
 }
 
-.spec-key {
+.spec-grid dt {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--color-text-dim);
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  padding-top: var(--space-2xs);
 }
 
-.spec-val {
+.spec-grid dd {
   font-family: var(--font-mono);
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--color-text-main);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: var(--space-2xs);
+  margin-bottom: var(--space-2xs);
 }
 
 .citation-block {
@@ -755,12 +764,13 @@ tr:hover td {
 
 .legend-swatch.pressure { background: var(--curve-pressure); }
 .legend-swatch.flow { background: var(--curve-flow); }
+.legend-swatch.target { background: var(--curve-target); }
 
 .svg-diagram {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
-  max-height: 380px;
+  max-height: 400px;
 }
 
 /* ==========================================================================

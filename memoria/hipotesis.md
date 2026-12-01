@@ -122,3 +122,9 @@
 - **Expectativa:** Capturar consultas de calibración mecánica avanzada de molinos ("alineacion muelas planas reloj comparador", "dial indicator flat burrs espresso", "chirp to lock distance molinillo").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-13).
 - **Estado:** ABIERTA.
+
+## [2026-11-30] H-034: Estandarización de Curvas Vectoriales SVG de Dinámica de Fluidos y Catálogo Vivo en /sistema
+- **Acción:** Despliegue en `sistema.html` y `style.css` del motor vectorial canónico para gráficos de control de extracción (Coffee Brewing Control Chart TDS% vs EY%) y curvas de perfilado hidráulico transitorio P(t)/Q(t) con doble eje paramétrico, tipografía tabular forzada y compatibilidad en modo oscuro, claro y alto contraste.
+- **Expectativa:** Reducir a 0 el tiempo de desarrollo de esquemas hidrodinámicos en nuevas monografías, asegurar CLS = 0.00 en pantallas de 320 px a 1200 px y garantizar plena accesibilidad cromática (ratio AAA).
+- **Falsación:** CLS > 0.005 en Search Console o errores de legibilidad en pantallas estrechas en 14 días (2026-12-14).
+- **Estado:** ABIERTA.

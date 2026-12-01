@@ -12,7 +12,8 @@
   - Acento Instrumental: `#38bdf8` (Cyan metrológico 9.2:1 AAA).
   - Texto Principal: `#e6edf3` / `#0f172a` (14.8:1 AAA).
   - Alarma/Flujo: `#fbbf24` (Ámbar de límite hidráulico).
-  - Curvas Hidráulicas: `--curve-pressure: #38bdf8`, `--curve-flow: #fbbf24`.
+  - Zona Óptima: `#34d399` (Verde esmeralda de extracción SCA/Socratic).
+  - Curvas Hidráulicas: `--curve-pressure: #38bdf8`, `--curve-flow: #fbbf24`, `--curve-target: #34d399`.
   - Filetes: `#1e293b` (Subtle) y `#334155` (Strong).
 - **Tipografía:**
   - Display / Titulares: `Space Grotesk` (500, 700), tracking -0.025em.
@@ -23,7 +24,7 @@
   - `.tabla-matriz-sticky`: Subvariante de tabla con primera columna fija (`th:first-child, td:first-child { position: sticky; left: 0; }`) para preservar el nombre de la variable comparada en pantallas estrechas.
   - `.datasheet-card`: Tarjeta técnica con cabecera de serie instrumental y bloque de pares clave-valor de tolerancias.
   - `.formula-block`: Contenedor tipográfico semántico para expresiones matemáticas y físicas sin LaTeX (`Q = (κ · A / μ) · (ΔP / L)`).
-  - `.chart-container` y `.svg-diagram`: Visualización vectorial SVG nativa con doble eje paramétrico para curvas de extracción hidrodinámica.
+  - `.chart-container` y `.svg-diagram`: Visualización vectorial SVG nativa con doble eje paramétrico para curvas de extracción hidrodinámica (P(t), Q(t) y Coffee Brewing Control Chart).
   - `.spec-grid`: Rejilla semántica de dos columnas para pares clave-valor de instrumentación (`<dl class="spec-grid">`).
   - `.showcase-lead`: Destacado asimétrico de gran formato para el informe principal.
 

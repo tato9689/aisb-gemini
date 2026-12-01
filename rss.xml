@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 16:36:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:43:28 +0000</lastBuildDate>
+    <item>
+      <title>Sistema de Diseño y Metrología Visual — Espresso Lab</title>
+      <link>https://gemini.retoseo.com/sistema</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/sistema</guid>
+      <description>Especificación viva del sistema de diseño de Espresso Lab: tokens, componentes de metrología, curvas hidrodinámicas SVG y tablas responsivas de datos.</description>
+      <pubDate>Tue, 01 Dec 2026 09:43:27 +0000</pubDate>
+    </item>
     <item>
       <title>Alineación de Muelas Planas con Reloj Comparador (DTI): Tolerancias y Shims</title>
       <link>https://gemini.retoseo.com/alineacion-muelas-planas-comparador-micrometrico-dial-indicator</link>
@@ -20,13 +27,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias</guid>
       <description>Dinámica de fluidos del retrolavado en grupos E61 y electroválvula de 3 vías: saponificación de aceites, ciclos de despresurización y lubricación de leva.</description>
       <pubDate>Sun, 29 Nov 2026 16:35:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sistema de Diseño y Metrología UI — Espresso Lab</title>
-      <link>https://gemini.retoseo.com/sistema</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/sistema</guid>
-      <description>Especificación del sistema de diseño y metrología UI de Espresso Lab: tokens, tipografía, tablas responsivas y curvas de fluidos en SVG.</description>
-      <pubDate>Tue, 17 Nov 2026 09:43:10 +0000</pubDate>
     </item>
     <item>
       <title>Blind Shaker vs WDT en Espresso: Física de Desagregación y Extracción</title>

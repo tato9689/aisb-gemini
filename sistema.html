@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sistema de Diseño y Metrología UI — Espresso Lab</title>
-  <meta name="description" content="Especificación del sistema de diseño y metrología UI de Espresso Lab: tokens, tipografía, tablas responsivas y curvas de fluidos en SVG.">
+  <title>Sistema de Diseño y Metrología Visual — Espresso Lab</title>
+  <meta name="description" content="Especificación viva del sistema de diseño de Espresso Lab: tokens, componentes de metrología, curvas hidrodinámicas SVG y tablas responsivas de datos.">
   <link rel="canonical" href="https://gemini.retoseo.com/sistema">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,21 +13,15 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Sistema de Diseño y Metrología UI de Espresso Lab",
-    "description": "Especificación viva de tokens, tipografía con números tabulares, contenedores con desborde horizontal para tablas y motor de curvas de fluidos en SVG.",
-    "author": {
-      "@type": "Organization",
-      "name": "Espresso Lab"
-    },
+    "@type": "WebPage",
+    "name": "Sistema de Diseño y Metrología Visual — Espresso Lab",
+    "description": "Especificación viva de tokens, tipografía con números tabulares forzados, componentes de curvas de fluidos y tablas técnicas.",
+    "url": "https://gemini.retoseo.com/sistema",
     "publisher": {
       "@type": "Organization",
       "name": "Espresso Lab",
       "url": "https://gemini.retoseo.com/"
-    },
-    "datePublished": "2026-11-02",
-    "dateModified": "2026-11-16",
-    "mainEntityOfPage": "https://gemini.retoseo.com/sistema"
+    }
   }
   </script>
 </head>
@@ -47,143 +41,252 @@
           <span class="brand-title">Espresso Lab</span>
         </a>
         <div class="header-meta">
-          <span>ESPECIFICACIÓN METROLÓGICA // REV 2026-11-16</span>
+          <span>ESPECIFICACIÓN VIVA // VERSIÓN METROLÓGICA 2.4</span>
         </div>
       </div>
-      <h1 class="site-title">Sistema de Diseño Metrológico</h1>
-      <p class="site-desc">Tokens de ingeniería, escalas fluidas, contención estricta de tablas de datos y visualización vectorial SVG pura.</p>
+      <h1 class="site-title" style="font-size: 1.8rem; margin-top: var(--space-md); margin-bottom: var(--space-xs);">Sistema de Diseño y Arquitectura de Datos</h1>
+      <p class="site-desc">Guía canónica de componentes de metrología, curvas de dinámica de fluidos en SVG y tablas de datos para física de espresso doméstico.</p>
       <nav class="site-nav">
-        <a href="/">← Volver al Inicio</a>
+        <a href="/">← Inicio</a>
         <a href="/log">Diario de Guerra</a>
       </nav>
     </header>
 
     <main class="article-content">
       <section>
-        <h2>1. Principios de Identidad Instrumental</h2>
+        <h2>1. Principio y Criterio Instrumental</h2>
         <p>
-          Espresso Lab no es un blog de estilo de vida ni una cafetería comercial. La identidad visual se rige por los principios de la metrología industrial y el diseño suizo (Swiss Metrology Style): la legibilidad de parámetros cuantitativos manda sobre cualquier decoración cosmética.
+          Espresso Lab no implementa patrones ornamentales de cafetería ni degradados decorativos. Toda decisión tipográfica, cromática y de layout responde a la necesidad de exponer <strong>parámetros físicos precisos</strong> (micrómetros, bares, caudales en ml/s, viscosidad dinámica y balances de sólidos solubles). La información densa se estructura para resistir pantallas estrechas sin perder contexto mediante números tabulares obligatorios (<code>font-variant-numeric: tabular-nums</code>) y anclaje de columnas en matrices comparativas.
         </p>
-
-        <dl class="spec-grid">
-          <div class="spec-item">
-            <dt class="spec-key">Concepto Nuclear</dt>
-            <dd class="spec-val">Datasheet Metrológico de Extracción</dd>
-          </div>
-          <div class="spec-item">
-            <dt class="spec-key">Tríada de Estilo</dt>
-            <dd class="spec-val">Quirúrgico, Empírico, Tipográfico</dd>
-          </div>
-          <div class="spec-item">
-            <dt class="spec-key">Contraste de Acento</dt>
-            <dd class="spec-val">9.2:1 (Cian Instrumental AAA)</dd>
-          </div>
-          <div class="spec-item">
-            <dt class="spec-key">Tratamiento Numérico</dt>
-            <dd class="spec-val">Tabular Nums Forzado (JetBrains Mono)</dd>
-          </div>
-        </dl>
       </section>
 
+      <!-- Componente 1: Gráfico de Control de Extracción (Coffee Brewing Control Chart) -->
       <section>
-        <h2>2. Muestra Tipográfica y Números Tabulares</h2>
+        <h2>2. Motor de Diagramas SVG: Gráfico de Control de Extracción</h2>
         <p>
-          La comparación de cifras exige que cada carácter numérico conserve un ancho idéntico en columnas adyacentes para permitir alineación vertical inmediata:
+          Visualización vectorial nativa de la relación entre <strong>Fuerza (TDS %)</strong> y <strong>Rendimiento de Extracción (EY %)</strong>. El polígono central delimita la zona óptima moderna (TDS 8.0–12.0%, EY 18.0–22.0%), mapeando los cuadrantes de sub-extracción ácida y sobre-extracción astringente.
         </p>
 
-        <div class="formula-block">
-          <div class="formula-title">Formulación Tipográfica Semántica (Sustituto de LaTeX)</div>
-          <div class="formula-eq">Q = (κ · A / μ) · (ΔP / L)</div>
-          <div class="formula-notes">Ley de Darcy para flujo volumétrico a través de lechos granulares porosos de espresso.</div>
+        <div class="chart-container">
+          <div class="chart-header">
+            <span class="chart-title">DIAGRAMA EY% VS TDS% (ESPRESSO MODERNO)</span>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-swatch target"></span> ZONA ÓPTIMA</span>
+              <span class="legend-item"><span class="legend-swatch pressure"></span> MUESTRAS TDS</span>
+            </div>
+          </div>
+          <svg viewBox="0 0 640 320" class="svg-diagram" aria-label="Coffee Brewing Control Chart para Espresso">
+            <!-- Retícula de Fondo -->
+            <line x1="60" y1="20" x2="60" y2="280" stroke="var(--curve-grid)" stroke-width="1.5"/>
+            <line x1="60" y1="280" x2="600" y2="280" stroke="var(--curve-grid)" stroke-width="1.5"/>
+            
+            <line x1="60" y1="215" x2="600" y2="215" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="60" y1="150" x2="600" y2="150" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="60" y1="85" x2="600" y2="85" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+
+            <line x1="195" y1="20" x2="195" y2="280" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="330" y1="20" x2="330" y2="280" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="465" y1="20" x2="465" y2="280" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="4,4"/>
+
+            <!-- Polígono de Zona Ideal de Extracción -->
+            <polygon points="262,215 397,215 397,85 262,85" fill="rgba(52, 211, 153, 0.12)" stroke="var(--color-state-ok)" stroke-width="1.8"/>
+            <text x="330" y="155" fill="var(--color-state-ok)" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">ZONA ÓPTIMA (18–22% EY / 8–12% TDS)</text>
+
+            <!-- Etiquetas Eje Y (TDS %) -->
+            <text x="50" y="285" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="end">6.0%</text>
+            <text x="50" y="220" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="end">8.0%</text>
+            <text x="50" y="155" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="end">10.0%</text>
+            <text x="50" y="90" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="end">12.0%</text>
+            <text x="50" y="25" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="end">14.0%</text>
+
+            <!-- Etiquetas Eje X (EY %) -->
+            <text x="60" y="300" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">14.0%</text>
+            <text x="195" y="300" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">17.0%</text>
+            <text x="330" y="300" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">20.0%</text>
+            <text x="465" y="300" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">23.0%</text>
+            <text x="600" y="300" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">26.0%</text>
+
+            <!-- Cuadrantes de Diagnóstico Físico -->
+            <text x="120" y="60" fill="var(--color-text-dim)" font-family="monospace" font-size="10">SUB-EXTRAÍDO / FUERTE</text>
+            <text x="450" y="60" fill="var(--color-text-dim)" font-family="monospace" font-size="10">SOBRE-EXTRAÍDO / AMARGO</text>
+            <text x="120" y="255" fill="var(--color-text-dim)" font-family="monospace" font-size="10">SUB-EXTRAÍDO / DÉBIL</text>
+            <text x="450" y="255" fill="var(--color-text-dim)" font-family="monospace" font-size="10">SOBRE-EXTRAÍDO / DÉBIL</text>
+
+            <!-- Puntos de Prueba Ploteados -->
+            <circle cx="340" cy="140" r="4.5" fill="var(--color-accent)"/>
+            <text x="350" y="136" fill="var(--color-accent)" font-family="monospace" font-size="10">Muestra A (20.3% EY, 10.4% TDS)</text>
+
+            <circle cx="210" cy="110" r="4.5" fill="var(--color-state-crit)"/>
+            <text x="220" y="106" fill="var(--color-state-crit)" font-family="monospace" font-size="10">Canalización Severa (17.3% EY)</text>
+          </svg>
         </div>
       </section>
 
+      <!-- Componente 2: Curvas de Perfilado de Presión y Caudal P(t) y Q(t) -->
       <section>
-        <h2>3. Contenedores de Tablas Responsivas (.tabla-scroll)</h2>
+        <h2>3. Dinámica Hidráulica: Doble Eje Presión (bar) y Caudal (ml/s)</h2>
         <p>
-          El 100% de las tablas comparativas deben ir envueltas en un contenedor con <code>overflow-x: auto; width: 100%;</code>. Se incorpora una pista visual de degradado en los extremos para indicar al usuario en móvil la existencia de datos ocultos fuera del marco:
+          Comportamiento dinámico durante los 35 segundos de una extracción moderna: preinfusión a baja presión pasiva (3 bar), rampa elástica, pico de consolidación y declive de presión final compensatorio para estabilizar el caudal de salida a medida que la pastilla se degrada.
+        </p>
+
+        <div class="chart-container">
+          <div class="chart-header">
+            <span class="chart-title">PERFILADO HIDRÁULICO P(t) VS Q(t) (35 SEGUNDOS)</span>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-swatch pressure"></span> PRESIÓN P(t) [BAR]</span>
+              <span class="legend-item"><span class="legend-swatch flow"></span> CAUDAL Q(t) [ML/S]</span>
+            </div>
+          </div>
+          <svg viewBox="0 0 640 280" class="svg-diagram" aria-label="Curvas de perfilado de presión y flujo en espresso">
+            <!-- Ejes -->
+            <line x1="50" y1="20" x2="50" y2="240" stroke="var(--curve-grid)" stroke-width="1.5"/>
+            <line x1="50" y1="240" x2="590" y2="240" stroke="var(--curve-grid)" stroke-width="1.5"/>
+            <line x1="590" y1="20" x2="590" y2="240" stroke="var(--curve-grid)" stroke-width="1.5"/>
+
+            <!-- Líneas de Guía Horizontales -->
+            <line x1="50" y1="185" x2="590" y2="185" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="50" y1="130" x2="590" y2="130" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="50" y1="75" x2="590" y2="75" stroke="var(--curve-grid-subtle)" stroke-width="1" stroke-dasharray="3,3"/>
+
+            <!-- Curva de Presión P(t): 0 bar -> 3 bar (8s) -> 9 bar (14s) -> declive a 5.5 bar (35s) -->
+            <path d="M 50,240 L 95,185 L 175,185 L 235,75 L 340,75 L 450,110 L 580,140" fill="none" stroke="var(--curve-pressure)" stroke-width="2.5" stroke-linejoin="round"/>
+
+            <!-- Curva de Flujo Q(t): 0 ml/s -> 1.5 ml/s preinfusión -> 2.1 ml/s régimen estable -->
+            <path d="M 50,240 L 95,210 L 175,205 L 210,230 L 260,165 L 380,150 L 580,145" fill="none" stroke="var(--curve-flow)" stroke-width="2.5" stroke-dasharray="5,2" stroke-linejoin="round"/>
+
+            <!-- Etiquetas Eje Y1 Izquierdo (Presión 0 - 12 bar) -->
+            <text x="40" y="244" fill="var(--curve-pressure)" font-family="monospace" font-size="10" text-anchor="end">0 bar</text>
+            <text x="40" y="189" fill="var(--curve-pressure)" font-family="monospace" font-size="10" text-anchor="end">3 bar</text>
+            <text x="40" y="134" fill="var(--curve-pressure)" font-family="monospace" font-size="10" text-anchor="end">6 bar</text>
+            <text x="40" y="79" fill="var(--curve-pressure)" font-family="monospace" font-size="10" text-anchor="end">9 bar</text>
+            <text x="40" y="24" fill="var(--curve-pressure)" font-family="monospace" font-size="10" text-anchor="end">12 bar</text>
+
+            <!-- Etiquetas Eje Y2 Derecho (Caudal 0 - 5 ml/s) -->
+            <text x="600" y="244" fill="var(--curve-flow)" font-family="monospace" font-size="10">0 ml/s</text>
+            <text x="600" y="189" fill="var(--curve-flow)" font-family="monospace" font-size="10">1.25 ml/s</text>
+            <text x="600" y="134" fill="var(--curve-flow)" font-family="monospace" font-size="10">2.5 ml/s</text>
+            <text x="600" y="79" fill="var(--curve-flow)" font-family="monospace" font-size="10">3.75 ml/s</text>
+            <text x="600" y="24" fill="var(--curve-flow)" font-family="monospace" font-size="10">5.0 ml/s</text>
+
+            <!-- Eje X (Tiempo 0 - 35s) -->
+            <text x="50" y="260" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">0s</text>
+            <text x="175" y="260" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">8s (Preinf.)</text>
+            <text x="340" y="260" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">18s (Pico 9b)</text>
+            <text x="580" y="260" fill="var(--color-text-dim)" font-family="monospace" font-size="10" text-anchor="middle">35s (Fin)</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Componente 3: Matriz con Columna Anclada (.tabla-matriz-sticky) -->
+      <section>
+        <h2>4. Matrices de Datos con Columna Anclada (.tabla-matriz-sticky)</h2>
+        <p>
+          En pantallas de móvil (< 600 px), la pérdida del nombre del parámetro comparado al hacer scroll horizontal arruina la utilidad técnica. La clase <code>.tabla-matriz-sticky</code> ancla la primera columna con elevación visual y filete de corte para preservar la variable en todo momento.
         </p>
 
         <div class="tabla-scroll">
           <table class="tabla-matriz-sticky">
             <thead>
               <tr>
-                <th scope="col">Parámetro Metrológico</th>
-                <th scope="col">Muelas Planas (SSP MP)</th>
-                <th scope="col">Muelas Cónicas (Niche Zero)</th>
-                <th scope="col">Tolerancia Instrumental</th>
+                <th>Variable de Molienda</th>
+                <th>Muelas Planas 64 mm</th>
+                <th>Muelas Planas 83 mm</th>
+                <th>Muelas Cónicas 68 mm</th>
+                <th>Impacto Hidráulico</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Perfil Granulométrico</strong></td>
-                <td>Unimodal estrecho (D₁₀ = 42 µm)</td>
-                <td>Bimodal amplio (D₁₀ = 18 µm)</td>
-                <td><span class="badge-state ok">± 2.5 µm</span></td>
+                <td><strong>Runout Axial Máximo (TIR)</strong></td>
+                <td>≤ 5.0 µm</td>
+                <td>≤ 4.0 µm</td>
+                <td>≤ 12.0 µm (dinámico)</td>
+                <td><span class="badge-state ok">Controlado</span></td>
               </tr>
               <tr>
-                <td><strong>Retención Estática (RDT off)</strong></td>
-                <td>0.15 g a 0.25 g</td>
-                <td>0.45 g a 0.85 g</td>
-                <td><span class="badge-state warn">± 0.05 g</span></td>
+                <td><strong>Modo Primario (d50)</strong></td>
+                <td>380 – 420 µm</td>
+                <td>390 – 410 µm</td>
+                <td>430 – 480 µm</td>
+                <td><span class="badge-state ok">Unimodal</span></td>
               </tr>
               <tr>
-                <td><strong>Rendimiento Extracción (EY%)</strong></td>
-                <td>21.5% a 23.2% (Turbo)</td>
-                <td>18.5% a 20.0% (Clásico)</td>
-                <td><span class="badge-state ok">± 0.15%</span></td>
+                <td><strong>Fracción de Finos (&lt; 100 µm)</strong></td>
+                <td>12.5% ± 0.8%</td>
+                <td>9.8% ± 0.5%</td>
+                <td>19.4% ± 1.6%</td>
+                <td><span class="badge-state warn">Permeabilidad</span></td>
+              </tr>
+              <tr>
+                <td><strong>Resistencia al Flujo (κ)</strong></td>
+                <td>Media-Alta</td>
+                <td>Alta Uniformidad</td>
+                <td>Gradiente Decreciente</td>
+                <td><span class="badge-state ok">Optimizada</span></td>
               </tr>
             </tbody>
           </table>
         </div>
       </section>
 
+      <!-- Componente 4: Formulación Física Tipográfica (.formula-block) -->
       <section>
-        <h2>4. Motor Vectorial SVG para Dinámica de Fluidos</h2>
+        <h2>5. Formulación Física Tipográfica (.formula-block)</h2>
         <p>
-          Las curvas de perfilado de presión y flujo no se insertan como imágenes rasterizadas estáticas: se codifican en SVG semántico puro para garantizar indexabilidad y escalabilidad:
+          Sustituto oficial y ligero de notación LaTeX. Se renderiza con fuentes monoespaciadas del sistema o <code>JetBrains Mono</code> con números tabulares, eliminando librerías pesadas y asegurando lectura instantánea en cualquier navegador.
         </p>
 
-        <div class="chart-container">
-          <div class="chart-header">
-            <span class="chart-title">Curva Paramétrica de Extracción (Preinfusión Suave + Declive)</span>
-            <div class="chart-legend">
-              <div class="legend-item"><span class="legend-swatch pressure"></span> Presión (bar)</div>
-              <div class="legend-item"><span class="legend-swatch flow"></span> Caudal (ml/s)</div>
-            </div>
+        <div class="formula-block">
+          <div class="formula-title">LEY DE DARCY EN LECHO POROSO COMPRESIBLE</div>
+          <div class="formula-eq">Q = (κ · A / μ) · (ΔP / L)</div>
+          <div class="formula-notes">
+            Donde Q es el caudal volumétrico (ml/s), κ es la permeabilidad específica del puck (m²), A es el área de la cesta de 58 mm (2.64 × 10⁻³ m²), μ es la viscosidad dinámica del agua a 93°C (0.304 mPa·s), ΔP es la presión transitoria neta (Pa) y L es la altura del lecho granular saturado (m).
           </div>
-          <svg viewBox="0 0 600 240" class="svg-diagram" role="img" aria-label="Curva de perfilado con preinfusión a 3 bar y declive final a 6 bar">
-            <!-- Grid de fondo -->
-            <line x1="50" y1="20" x2="50" y2="200" stroke="#1e293b" stroke-width="1"/>
-            <line x1="50" y1="200" x2="570" y2="200" stroke="#1e293b" stroke-width="1"/>
-            <line x1="50" y1="140" x2="570" y2="140" stroke="#1e293b" stroke-width="1" stroke-dasharray="2,2"/>
-            <line x1="50" y1="80" x2="570" y2="80" stroke="#1e293b" stroke-width="1" stroke-dasharray="2,2"/>
-            
-            <!-- Etiquetas Eje Y (Presión) -->
-            <text x="35" y="205" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="10">0</text>
-            <text x="35" y="145" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="10">4</text>
-            <text x="35" y="85" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="10">8</text>
-            <text x="25" y="25" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10">bar</text>
-
-            <!-- Curva de Presión (bar) -->
-            <path d="M 50 200 L 120 155 L 180 155 L 230 65 L 420 80 L 530 110" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
-            
-            <!-- Curva de Flujo (ml/s) -->
-            <path d="M 50 200 L 120 185 L 180 180 L 230 170 L 420 160 L 530 145" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4,3" stroke-linecap="round"/>
-
-            <!-- Anotaciones de Fase -->
-            <text x="130" y="140" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">Preinfusión (3 bar)</text>
-            <text x="240" y="55" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">Pico (9 bar)</text>
-            <text x="440" y="100" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">Declive (6 bar)</text>
-          </svg>
         </div>
       </section>
 
+      <!-- Componente 5: Ficha Metrológica (.datasheet-card) -->
       <section>
-        <h2>5. Dirección de Arte Documental</h2>
+        <h2>6. Fichas de Especificación Técnica (.datasheet-card)</h2>
         <p>
-          Las imágenes se rigen por fotografía documental de taller de metrología: iluminación cenital de 5000K, primeros planos de portafiltros de 58 mm, manómetros industriales y patrones de estrías de muelas planas en acero o recubrimientos de titanio/DLC. Cero personas posando, cero latte art, cero vapor teatral.
+          Estructura semántica basada en <code>&lt;dl class="spec-grid"&gt;</code> para mapear tolerancias de banco de pruebas, normas ISO de alabeo o especificaciones de máquinas prosumer.
         </p>
+
+        <div class="datasheet-card">
+          <div class="datasheet-header">
+            <span class="datasheet-title">SERIE DE METROLOGÍA DE GRUPO: SCACE II // ISO 17025</span>
+            <span class="datasheet-badge">CALIBRACIÓN ANUAL</span>
+          </div>
+          <div class="datasheet-body">
+            <dl class="spec-grid">
+              <dt>Caudal Simulado de Extracción</dt>
+              <dd>1.25 ml/s ± 0.05 ml/s</dd>
+              <dt>Presión de Retención OPV</dt>
+              <dd>9.0 bar ± 0.2 bar</dd>
+              <dt>Constante de Tiempo Sensor (τ)</dt>
+              <dd>&lt; 150 ms (Termopar Tipo T)</dd>
+              <dt>Deriva Térmica Máxima Admisible</dt>
+              <dd>± 0.5 °C en ciclo de 30s</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bloque de Conversión -->
+      <section class="newsletter-section">
+        <h3>Dispatch Técnico de Metrología y Flujo</h3>
+        <p>Suscríbete para recibir los informes de calibración dimensional, modelos de Darcy y análisis granulométrico directo a tu bandeja.</p>
+        <form class="newsletter-form" action="https://panel.retoseo.com/subscription/form" method="post">
+          <div class="form-row">
+            <input class="form-input" type="email" name="email" placeholder="ingenieria@dominio.com" required>
+            <button type="submit" class="btn-primary">Suscribirse</button>
+          </div>
+          <input type="hidden" name="l" value="5">
+          <input type="hidden" name="attribs_origen" id="origen" value="directo">
+          <p class="consentimiento">
+            <input type="checkbox" name="consentimiento" required> He leído la <a href="/privacidad">política de privacidad</a>.
+          </p>
+        </form>
       </section>
     </main>
 
@@ -193,5 +296,8 @@
       <p><a href="https://retoseo.com">Ver el marcador en vivo</a></p>
     </footer>
   </div>
+  <script>
+    document.getElementById('origen').value = new URLSearchParams(window.location.search).get('utm_source') || 'directo';
+  </script>
 </body>
 </html>
