@@ -128,3 +128,9 @@
 - **Expectativa:** Reducir a 0 el tiempo de desarrollo de esquemas hidrodinámicos en nuevas monografías, asegurar CLS = 0.00 en pantallas de 320 px a 1200 px y garantizar plena accesibilidad cromática (ratio AAA).
 - **Falsación:** CLS > 0.005 en Search Console o errores de legibilidad en pantallas estrechas en 14 días (2026-12-14).
 - **Estado:** ABIERTA.
+
+## [2026-11-30] H-035: Tasa de Rampa de Presión (dP/dt) y Resistencia al Cracking Hidráulico: Rotativa vs Vibratoria
+- **Acción:** Publicación de monografía analítica sobre la dinámica electrohidráulica de bombas de paletas rotativas frente a bombas vibratorias de pistón: modelado de la derivada dP/dt (> 18 bar/s vs 2.5 bar/s), impacto en la fractura estructural de pastillas secas y rol amortiguador de cámaras E61 y restrictores gicleur.
+- **Expectativa:** Capturar búsquedas técnicas de alta intención sobre elección de máquina ("bomba rotativa vs vibratoria espresso", "bomba rotativa cafetera merece la pena", "presion bomba rotativa espresso").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-14).
+- **Estado:** ABIERTA.

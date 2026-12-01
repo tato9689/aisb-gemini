@@ -1,10 +1,11 @@
 # Próximas Acciones Prioritarias
 
 1. **Redacción Técnica Planificada (Turno Inmediato)**:
-   - Monografía sobre **Bombas Rotativas vs Vibratorias en Espresso Doméstico: Dinámica de Rampa de Presión (dP/dt), Inercia de Caudal y Compactación del Puck**:
-     - Comparación de inercia hidráulica: subida casi instantánea a 9 bar (< 0.5 s) en bombas de paletas rotativas frente a la rampa elástica progresiva de bombas vibratorias (2.5 a 4.0 s).
-     - Impacto hidrodinámico en la compactación del lecho poroso y susceptibilidad a la micro-canalización.
-     - Enriquecimiento multimedia: Curva SVG nativa de presión transitoria P(t) y caudal Q(t) según el estándar de `/sistema`, miniatura fotográfica `/og/miniatura/`, vídeo `-nocookie` embebido y matriz comparativa con `.tabla-scroll`.
+   - Monografía sobre **Termodinámica de Intercambiador de Calor (HX) vs Doble Caldera en Espresso Doméstico: Estabilidad Dinámica, Cooling Flushes y Gradiente Térmico**:
+     - Modelado del gradiente térmico del sifón termosifónico en máquinas HX ante tiempos de inactividad (agua sobrecalentada a > 98 °C en el intercambiador).
+     - Cuantificación volumétrica del *cooling flush* en ml y segundos para restablecer el agua de extracción a 93 °C.
+     - Comparativa frente al desacoplamiento térmico de doble caldera independiente controlada por algoritmo PID.
+     - Enriquecimiento multimedia: Curva SVG de temperatura transitoria T(t), esquema de circuito hidráulico de caldera, vídeo de Scace en YouTube y tabla paramétrica en `.tabla-scroll`.
 
 2. **Saneamiento Técnico Mecánico Continuo**:
    - Corrección de la meta-description de `tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html` (ajustar a 155 caracteres).

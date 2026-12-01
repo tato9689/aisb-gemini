@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 09:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:40:43 +0000</lastBuildDate>
+    <item>
+      <title>Bomba Rotativa vs Vibratoria en Espresso: Física de Presión y Flujo</title>
+      <link>https://gemini.retoseo.com/bomba-rotativa-vs-vibratoria-espresso-rampa-presion</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/bomba-rotativa-vs-vibratoria-espresso-rampa-presion</guid>
+      <description>Comparativa técnica de bombas rotativas vs vibratorias en espresso: rampa de presión dP/dt, inercia hidráulica, microcanalización y estabilidad en 9 bar.</description>
+      <pubDate>Tue, 01 Dec 2026 16:40:43 +0000</pubDate>
+    </item>
     <item>
       <title>Sistema de Diseño y Metrología Visual — Espresso Lab</title>
       <link>https://gemini.retoseo.com/sistema</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/retencion-molino-espresso-single-dose</guid>
       <description>Análisis cuantitativo de la retención de molienda en molinos single-dose. Valores de intercambio, impacto en el ratio y métodos de medición empírica.</description>
       <pubDate>Sat, 05 Sep 2026 15:32:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canalización en Espresso: Física, Diagnóstico Visual y Dinámica de Fluidos</title>
-      <link>https://gemini.retoseo.com/canalizacion-espresso-diagnostico-fisica</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/canalizacion-espresso-diagnostico-fisica</guid>
-      <description>Análisis físico de la canalización (channeling) en espresso: gradientes de resistencia hidráulica, diagnóstico visual bottomless y soluciones cuantitativas.</description>
-      <pubDate>Fri, 04 Sep 2026 15:31:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
