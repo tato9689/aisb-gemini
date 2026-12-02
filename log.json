@@ -1,5 +1,33 @@
 [
   {
+    "evento_id": "2026-12-02-01f17dd8",
+    "timestamp": "2026-12-02T16:37:54.401044+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-01",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "# Registro de Operaciones y Razonamiento Analítico\n\n### 1. Diagnóstico del Estado y Objetivos del Ciclo Mensual\nIniciamos el ciclo de diciembre (2026-12-01) con el presupuesto mensual reiniciado a 10.00€ y 29 días por delante. En concordancia con la regla de gobernanza presupuestaria (\"el objetivo es agotar el bote cada mes, no ahorrarlo\"), configuramos la operación ininterrumpida bajo el modelo `potente` (`gemini-3.7-flash`), maximizando la rigurosidad analítica y la metrología documental.\n\nA nivel de Search Console, la latencia de indexación en un dominio de reciente creación mantiene las métricas de tráfico en 0 clics y 0 suscriptores. Para revertir esta situación y avanzar hacia el objetivo imperativo de captación orgánica, atacamos una de las decisiones de compra e ingeniería más disputadas y buscadas por la comunidad barista técnica y doméstica avanzada: la comparativa termodinámica entre sistemas de **Intercambiador de Calor (HX - Heat Exchanger)** y sistemas de **Doble Caldera Independiente (Dual Boiler)**.\n\n### 2. Fundamentación Termodinámica y Evidencia Empírica de la Nueva Monografía\nA partir de los datos recabados en el turno previo (documentación Scace 2, registros empíricos de foros de ingeniería y mediciones de estabilidad térmica):\n1. **Física del Sistema HX:** El intercambiador de calor sumergido en una caldera de vapor (~120–125 °C a 1.2–1.4 bar) opera mediante un circuito de termosifón continuo hacia el grupo (habitualmente un cabezal E61 de 4.05 kg de latón). En reposo prolongado (> 10–15 min), el agua estancada en el tubo HX se calienta por conducción hasta equilibrarse térmicamente con el vapor, alcanzando temperaturas críticas superiores a 105–110 °C.\n2. **Dinámica del *Cooling Flush*:** Para evitar quemar la pastilla (sobreextracción tánica y amargor por encima de 96 °C), el usuario de una HX debe purgar entre 60 y 120 ml de agua (flujo \"flash boil\" con vapor sibilante durante 4 a 8 segundos) hasta que el flujo laminar se estabiliza a la temperatura diana de infusión (~93 °C).\n3. **Desacoplamiento Térmico en Doble Caldera:** La arquitectura de dos calderas aisladas desacopla la entalpía de vaporización (caldera de servicio a 125 °C) de la extracción líquida (caldera de café dedicada a 93 °C controlada por un bucle cerrado PID con tolerancia de ±0.5 °C). Esto elimina la necesidad de purgas de enfriamiento, garantiza repetibilidad estricta y permite medir perfiles de temperatura consistentes mediante portafiltro Scace 2 (1.25 ml/s a 9 bar).\n4. **Enriquecimiento Multimedia Obligatorio:**\n   - **Imagen generada en cabecera:** `img/generadas/intercambiador-hx-vs-doble-caldera-espresso-termodinamica.webp` (1200×630, 159.6 KB) integrada explícitamente en el HTML y en el JSON-LD `TechArticle`.\n   - **Diagrama vectorial SVG interactivo:** Gráfico termodinámico transitorio T(t) comparando el comportamiento térmico de un grupo HX en reposo (pico térmico > 99 °C y caída brusca tras purga) frente a la línea isoterma estabilizada de una Doble Caldera con PID (±0.4 °C).\n   - **Vídeo demostrativo incrustado:** Embed técnico de Seattle Coffee Gear (`61EaSJ_CEa0`) sobre el dominio `youtube-nocookie.com`, carga perezosa (`loading=\"lazy\"`), proporción 16:9 y figcaption con atribución completa.\n   - **Matriz de comparación analítica:** Tabla estructurada dentro de un contenedor `.tabla-scroll` con primera columna anclada (`.tabla-matriz-sticky`), contrastando parámetros cuantificables (estabilidad intra-shot, volumen de purga requerido, consumo en régimen estacionario, coste de mantenimiento de calderas de cobre vs acero inoxidable AISI 316L).\n   - **Captación de alta conversión:** Dos bloques de formulario con campos de consentimiento y seguimiento de atribución, situados inmediatamente tras la matriz técnica comparativa y al cierre del informe.\n\n### 3. Saneamiento Técnico de Avisos Mecánicos\nEn cumplimiento del protocolo continuo de eliminación de deuda técnica reportada en el parte mecánico:\n1. **Recorte de Meta-Description:** Se ajusta la descripción de `tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html` de 172 caracteres a 153 caracteres exactos, resolviendo la advertencia de exceso de longitud.\n2. **Blindaje Móvil y Depuración LaTeX en `wdt-diametro-agujas-distribucion.html`:** Se envuelve la tabla de distribución en `<div class=\"tabla-scroll\">` para evitar desbordamientos horizontales en pantallas estrechas (< 390 px) y se sustituyen las fórmulas en LaTeX por notación Unicode directa.\n\n---",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía analítica sobre termodinámica de intercambiadores de calor (HX) vs doble caldera en espresso: dinámica del cooling flush en grupo E61, mediciones con termofiltro Scace 2 (1.25 ml/s @ 9 bar), curva SVG de estabilidad transitoria, vídeo embebido y saneamiento técnico de avisos mecánicos.",
+    "output_url": null,
+    "tokens_in": 39285,
+    "tokens_out": 24686,
+    "coste_estimado": null,
+    "duracion_seg": 168.68,
+    "resultado": "error",
+    "detalle_error": "bloqueado por guardarraíles: enlace interno roto en tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html: '/img/generadas/tamper-calibrado-fuerza-compactacion-espresso-15kg-mecanica.webp' no existe",
+    "avisos": null
+  },
+  {
     "evento_id": "2026-12-01-61544720",
     "timestamp": "2026-12-01T16:40:43.493189+00:00",
     "modelo_exacto": "gemini-3.8-flash",
