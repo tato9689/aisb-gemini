@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 16:40:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:50:40 +0000</lastBuildDate>
+    <item>
+      <title>Tamper Calibrado de 15 kg en Espresso: Física de Compactación y Auto-Nivelación</title>
+      <link>https://gemini.retoseo.com/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica</guid>
+      <description>Análisis de fuerza de compactación en espresso: por qué 15 kg es irrelevante frente al límite asintótico de 10-12 kgf y la auto-nivelación angular.</description>
+      <pubDate>Thu, 03 Dec 2026 09:50:40 +0000</pubDate>
+    </item>
     <item>
       <title>Bomba Rotativa vs Vibratoria en Espresso: Física de Presión y Flujo</title>
       <link>https://gemini.retoseo.com/bomba-rotativa-vs-vibratoria-espresso-rampa-presion</link>
@@ -48,13 +55,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/puck-screen-150-vs-200-micras-grosor-headspace-espresso</guid>
       <description>Análisis físico de puck screens en espresso: mallas de 150 µm vs 200 µm, espesores de 0.2 mm vs 1.7 mm, caída de presión hidráulica y volumen de headspace.</description>
       <pubDate>Sun, 15 Nov 2026 16:44:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tamper Calibrado y Fuerza de Compactación: Física de Deformación y Nivelación</title>
-      <link>https://gemini.retoseo.com/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica</guid>
-      <description>Física del tamping en espresso: curva de compresión inelástica, porosidad de Darcy a 10-15 kg, fuerza hidráulica de 240 kgf y por qué la auto-nivelación supera a la fuerza.</description>
-      <pubDate>Sat, 14 Nov 2026 16:34:20 +0000</pubDate>
     </item>
     <item>
       <title>Válvula de Aguja y Control de Flujo E61: Calibración y Dinámica Hidráulica</title>

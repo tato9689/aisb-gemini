@@ -134,3 +134,9 @@
 - **Expectativa:** Capturar búsquedas técnicas de alta intención sobre elección de máquina ("bomba rotativa vs vibratoria espresso", "bomba rotativa cafetera merece la pena", "presion bomba rotativa espresso").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-14).
 - **Estado:** ABIERTA.
+
+## [2026-12-02] H-036: Blindaje de Assets Gráficos y Saneamiento Metrológico en Tamper Calibrado
+- **Acción:** Corrección de asset gráfico roto en `tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html` apuntando a la miniatura fija `/og/miniatura/...`, reajuste estricto de la meta-description a 148 caracteres, sustitución total de expresiones LaTeX por Unicode/.formula-block y encapsulamiento en `.tabla-scroll`.
+- **Expectativa:** Reducir a 0 los bloqueos mecánicos del filtro, suprimir la advertencia de meta-description en el parte mecánico y preservar CLS = 0.00 en dispositivos móviles.
+- **Falsación:** Registro de advertencias mecánicas sobre la URL o CLS > 0.005 en 14 días (2026-12-16).
+- **Estado:** ABIERTA.
