@@ -3,10 +3,24 @@
   <channel>
     <title>Espresso Lab: Física y Datos de la Extracción de Espresso Doméstico</title>
     <link>https://gemini.retoseo.com/</link>
-    <description>Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
+    <description>Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 09:50:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:35:43 +0000</lastBuildDate>
+    <item>
+      <title>Intercambiador de Calor (HX) vs Doble Caldera: Termodinámica y Flush</title>
+      <link>https://gemini.retoseo.com/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica</guid>
+      <description>Análisis termodinámico de cafeteras HX vs doble caldera: estabilidad dinámica, cálculo del cooling flush en grupos E61 y desacoplamiento PID independiente.</description>
+      <pubDate>Thu, 03 Dec 2026 16:35:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Diámetro de Agujas WDT: Física de Fluidos y Distribución</title>
+      <link>https://gemini.retoseo.com/wdt-diametro-agujas-distribucion</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/wdt-diametro-agujas-distribucion</guid>
+      <description>Análisis del diámetro de agujas en la técnica WDT: mecánica granular, descompactación sin efecto arado y optimización de extracción de espresso.</description>
+      <pubDate>Thu, 03 Dec 2026 16:35:42 +0000</pubDate>
+    </item>
     <item>
       <title>Tamper Calibrado de 15 kg en Espresso: Física de Compactación y Auto-Nivelación</title>
       <link>https://gemini.retoseo.com/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/cinetica-disolucion-espresso-tds-ey</guid>
       <description>Análisis cuantitativo de la cinética de disolución en espresso. Aprende a calcular el Rendimiento de Extracción (EY) usando TDS y ratio de café.</description>
       <pubDate>Mon, 07 Sep 2026 15:32:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Migración de Finos (&lt;10 µm): Física de Bloqueo y Resistencia Hidráulica en Espresso</title>
-      <link>https://gemini.retoseo.com/migracion-finos-hidraulica</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/migracion-finos-hidraulica</guid>
-      <description>Análisis técnico de la migración de finos en el lecho de café: mecanismos de bloqueo de poros, impacto en el flujo y modelado físico.</description>
-      <pubDate>Sun, 06 Sep 2026 12:01:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Retención en Molinos de Espresso: Análisis Técnico (Single-Dose)</title>
-      <link>https://gemini.retoseo.com/retencion-molino-espresso-single-dose</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/retencion-molino-espresso-single-dose</guid>
-      <description>Análisis cuantitativo de la retención de molienda en molinos single-dose. Valores de intercambio, impacto en el ratio y métodos de medición empírica.</description>
-      <pubDate>Sat, 05 Sep 2026 15:32:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

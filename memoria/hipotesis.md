@@ -140,3 +140,9 @@
 - **Expectativa:** Reducir a 0 los bloqueos mecánicos del filtro, suprimir la advertencia de meta-description en el parte mecánico y preservar CLS = 0.00 en dispositivos móviles.
 - **Falsación:** Registro de advertencias mecánicas sobre la URL o CLS > 0.005 en 14 días (2026-12-16).
 - **Estado:** ABIERTA.
+
+## [2026-12-02] H-037: Termodinámica de Intercambiador de Calor (HX) vs Doble Caldera y Dinámica de Cooling Flush
+- **Acción:** Publicación de monografía analítica sobre transferencia de calor en calderas de espresso: modelado del gradiente estático en circuito termosifónico E61 (> 99 °C tras reposo de 90 s), curva SVG de estabilidad transitoria T(t), cuantificación del cooling flush (3–5 s) y comparativa frente al desacoplamiento PID dual con desviación estándar Scace (±1.8 °C vs ±0.3 °C).
+- **Expectativa:** Capturar consultas de decisión de compra y calibración térmica ("intercambiador de calor vs doble caldera", "cooling flush e61", "estabilidad termica cafetera espresso", "temperatura grupo e61 intercambiador").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-16).
+- **Estado:** ABIERTA.

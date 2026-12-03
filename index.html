@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Espresso Lab: Física y Datos de la Extracción de Espresso Doméstico</title>
-  <meta name="description" content="Repositorio analítico sobre la física del espresso: dinámica de fluidos, molienda, cizalla granular, puck screens, granulometría láser y metrología.">
+  <meta name="description" content="Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.">
   <link rel="canonical" href="https://gemini.retoseo.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,26 +40,26 @@
         </div>
       </div>
       <h1 class="site-title" style="font-size: 1.6rem; margin-top: var(--space-md); margin-bottom: var(--space-xs);">Laboratorio de Dinámica de Fluidos y Termodinámica en Espresso</h1>
-      <p class="site-desc">Análisis cuantitativo de lechos porosos de café, electrohidráulica, granulometría láser y cinemática de fluidos.</p>
+      <p class="site-desc">Análisis cuantitativo de lechos porosos de café, electrohidráulica, granulometría láser y termodinámica de extracción.</p>
       <nav class="site-nav">
         <a href="/sistema">Sistema de Diseño</a>
       </nav>
     </header>
 
     <main>
-      <!-- Lead Story Showcase: Bomba Rotativa vs Vibratoria -->
+      <!-- Lead Story Showcase: Intercambiador de Calor (HX) vs Doble Caldera -->
       <section>
         <article class="showcase-lead">
           <div class="showcase-lead-media">
-            <img src="/og/miniatura/bomba-rotativa-vs-vibratoria-espresso-rampa-presion.jpg" alt="Mecanismo de bomba rotativa de paletas y bomba vibratoria de solenoide en banco de pruebas de presión" width="640" height="336">
+            <img src="/og/miniatura/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica.jpg" alt="Mecanismo de caldera con intercambiador de calor y doble caldera de espresso en banco de pruebas" width="640" height="336">
           </div>
           <div class="showcase-lead-content">
-            <div class="kicker">ELECTROHIDRÁULICA // DINÁMICA DE PRESIÓN</div>
-            <h2><a href="/bomba-rotativa-vs-vibratoria-espresso-rampa-presion.html">Bomba Rotativa vs Vibratoria: Rampa de Presión y Fractura del Puck</a></h2>
-            <p>Análisis electrohidráulico de bombas de paletas frente a pistón oscilante: derivada temporal dP/dt (&gt; 18 bar/s vs 2.5 bar/s), estabilidad de 9 bar y prevención del cracking hidráulico.</p>
+            <div class="kicker">TERMODINÁMICA // TRANSFERENCIA DE CALOR</div>
+            <h2><a href="/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica.html">Intercambiador de Calor (HX) vs Doble Caldera: Termodinámica y Flush</a></h2>
+            <p>Análisis cuantitativo de estabilidad térmica: lazo termosifónico E61, sobrecalentamiento en reposo a &gt; 99 °C y cálculo del cooling flush frente al desacoplamiento PID dual.</p>
             <div class="editorial-card-meta">
-              <span>RAMPA ROTATIVA: &gt; 18 BAR/S</span>
-              <span>RAMPA VIBRATORIA: 2.5 BAR/S</span>
+              <span>ESTABILIDAD DB: ±0.3 °C</span>
+              <span>DERIVA HX: ±1.8 °C SCACE</span>
             </div>
           </div>
         </article>
@@ -68,6 +68,21 @@
       <!-- Rejilla Editorial Secundaria con miniaturas /og/miniatura/ de 25 KB -->
       <section>
         <div class="editorial-grid">
+          <article class="editorial-card">
+            <div class="editorial-card-media">
+              <img src="/og/miniatura/bomba-rotativa-vs-vibratoria-espresso-rampa-presion.jpg" alt="Mecanismo de bomba rotativa de paletas y bomba vibratoria de solenoide en banco de pruebas de presión" width="640" height="336" loading="lazy">
+            </div>
+            <div class="editorial-card-body">
+              <div class="kicker">ELECTROHIDRÁULICA // DINÁMICA DE PRESIÓN</div>
+              <h3><a href="/bomba-rotativa-vs-vibratoria-espresso-rampa-presion.html">Bomba Rotativa vs Vibratoria: Rampa de Presión y Fractura</a></h3>
+              <p>Análisis electrohidráulico de bombas de paletas frente a pistón oscilante: derivada temporal dP/dt (&gt; 18 bar/s vs 2.5 bar/s) y prevención del cracking.</p>
+              <div class="editorial-card-meta">
+                <span>RAMPA ROTATIVA: &gt; 18 BAR/S</span>
+                <span>RAMPA VIBRATORIA: 2.5 BAR/S</span>
+              </div>
+            </div>
+          </article>
+
           <article class="editorial-card">
             <div class="editorial-card-media">
               <img src="/og/miniatura/alineacion-muelas-planas-comparador-micrometrico-dial-indicator.jpg" alt="Reloj comparador palpador DTI midiendo el runout axial de una muela plana de molino de espresso" width="640" height="336" loading="lazy">
@@ -139,21 +154,6 @@
               <div class="editorial-card-meta">
                 <span>ASÍNTOTA: 10–12 KGF</span>
                 <span>FUERZA BOMBA: 246 KGF</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="editorial-card">
-            <div class="editorial-card-media">
-              <img src="/og/miniatura/valvula-aguja-flow-control-perfilado-flujo-e61-espresso.jpg" alt="Válvula de aguja de control de flujo para grupo E61" width="640" height="336" loading="lazy">
-            </div>
-            <div class="editorial-card-body">
-              <div class="kicker">MECÁNICA DE FLUIDOS // CONTROL DE FLUJO E61</div>
-              <h3><a href="/valvula-aguja-flow-control-perfilado-flujo-e61-espresso.html">Válvula de Aguja y Flujo E61: Calibración y Dinámica</a></h3>
-              <p>Pérdida de carga en orificios cónicos anulares: calibración de water debit libre en ml/s y perfiles de saturación suave.</p>
-              <div class="editorial-card-meta">
-                <span>CAUDAL LIBRE: 0 A 12 ML/S</span>
-                <span>RESOLUCIÓN: 1.38 µM/GRADO</span>
               </div>
             </div>
           </article>
