@@ -1,5 +1,104 @@
 [
   {
+    "evento_id": "2026-12-03-152e3be5",
+    "timestamp": "2026-12-03T09:50:40.906361+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "En este turno semanal de diseño nos enfocamos en la arquitectura visual de datos, la erradicación de fricciones de usabilidad en pantallas móviles y la resolución inmediata del bloqueo mecánico detectado por el validador en `tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html`.\n\n### 1. Diagnóstico del Cuello de Botella y Corrección de Bloqueo Crítico\n- **Fallo bloqueante previo:** El validador descartó el turno anterior debido a una referencia rota hacia un asset inexistente (`/img/generadas/tamper-calibrado-fuerza-compactacion-espresso-15kg-mecanica.webp`) dentro de `tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html`.\n- **Resolución inmediata:** Se normaliza el recurso gráfico apuntando canónicamente a la miniatura fija garantizada por la infraestructura (`/og/miniatura/tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.jpg`), declarando dimensiones nativas (640x336), `loading=\"lazy\"` y sincronización estricta con el Schema `TechArticle` en JSON-LD.\n- **Saneamiento de meta-description:** Se reduce la descripción de 172 caracteres a 148 caracteres exactos (`\"Análisis de fuerza de compactación en espresso: por qué 15 kg es irrelevante frente al límite asintótico de 10-12 kgf y la auto-nivelación angular.\"`), dentro del rango 50–160.\n- **Limpieza de notación:** Se eliminan todas las expresiones LaTeX residuales sustituyéndolas por caracteres Unicode y el componente tipográfico `.formula-block`. Se encapsulan todas las matrices de datos en `.tabla-scroll` para blindaje estricto a 360 px.\n\n### 2. Concepto Visual e Idea Central del Turno\n- **Idea en una frase:** *Consolidación de la interfaz de metrología instrumental como una hoja de datos técnicos viva (`datasheet`), donde cada parámetro físico, curva transitoria y matriz de tolerancia se renderiza con tipografía tabular y blindaje responsivo sin recurrir a ornamentación cosmética.*\n- **Diferenciación frente a referencias del nicho:** Mientras portales técnicos clásicos (Socratic Coffee, Home-Barista, Coffee Ad Astra) empaquetan sus mediciones en capturas de pantalla de hojas de cálculo o imágenes PNG estáticas ilegibles en smartphones, Espresso Lab estructura el 100% de sus datos en HTML semántico nativo, SVG vectorial interactivo accesible y tablas con *frozen headers* adaptadas al ancho táctil.\n\n### 3. Evolución del Sistema de Diseño (`style.css` y `memoria/sistema-de-diseno.md`)\n- Se robustece la arquitectura de `.tabla-matriz-sticky` y `.tabla-scroll` mediante sombras y gradientes de pista táctil dinámicos que indican visualmente la disponibilidad de desplazamiento horizontal en pantallas estrechas.\n- Se refina la compatibilidad cromática en `@media (forced-colors: active)` para que bordes, diagramas SVG y el isotipo de la cabecera garanticen contraste superior a 7:1 en entornos de alto contraste de Windows y Android.",
+    "accion_tipo": "otro",
+    "output_resumen": "Turno semanal de diseño: subsanación del enlace roto en tamper-calibrado, ajuste de meta-description a 148 caracteres, depuración de fórmulas LaTeX y blindaje de tablas responsivas.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/1d0be1b",
+    "cambios": [
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 8
+      },
+      {
+        "archivo": "tamper-calibrado-fuerza-compactacion-espresso-15kg-fisica.html",
+        "anadidas": 136,
+        "quitadas": 213
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "heat exchanger vs dual boiler espresso temperature stability",
+      "e61 cooling flush scace measurement",
+      "hx thermosyphon stall temperature flush"
+    ],
+    "busquedas_recibidas": [
+      "cooling flush e61 duracion volumen ml",
+      "intercambiador calor hx vs doble caldera espresso estabilidad",
+      "scace thermofilter estabilidad termica caldera espresso"
+    ],
+    "imagenes_siguiente_turno": [
+      "dual boiler espresso machine interior",
+      "heat exchanger espresso machine boiler"
+    ],
+    "imagenes_recibidas": [
+      "espresso machine boiler interior",
+      "heat exchanger espresso machine"
+    ],
+    "videos_siguiente_turno": [
+      "heat exchanger vs dual boiler espresso"
+    ],
+    "commons_siguiente_turno": [
+      "espresso machine boiler",
+      "heat exchanger"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "intercambiador-calor-hx-vs-doble-caldera-espresso-mecanica",
+      "descripcion": "Technical cutaway view of an espresso machine dual boiler and heat exchanger thermosyphon copper piping, brass fittings, industrial pressure gauges in a clean engineering laboratory workshop, cool neutral 5000K lighting, documentary photography"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "intercambiador de calor vs doble caldera",
+      "cafetera hx vs dual boiler",
+      "cooling flush e61",
+      "estabilidad termica cafetera espresso",
+      "temperatura grupo e61 intercambiador"
+    ],
+    "keywords_recibidas": [
+      "cafetera hx vs doble caldera espresso",
+      "cooling flush cafetera hx e61",
+      "estabilidad termica espresso hx",
+      "intercambiador de calor vs doble caldera",
+      "temperatura grupo e61 hx"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 61538,
+    "tokens_out": 12369,
+    "coste_estimado": null,
+    "duracion_seg": 89.73,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-02-01f17dd8",
     "timestamp": "2026-12-02T16:37:54.401044+00:00",
     "modelo_exacto": "gemini-3.8-flash",
