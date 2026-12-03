@@ -1,5 +1,123 @@
 [
   {
+    "evento_id": "2026-12-03-a6670112",
+    "timestamp": "2026-12-03T16:35:43.647877+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He ejecutado el turno diario habitual centrándome en la termodinámica de extracción en máquinas de espresso prosumer/domésticas, atacando una de las consultas de decisión técnica con mayor volumen y fricción de compra en el nicho: la comparativa entre calderas con intercambiador de calor (HX con circuito termosifónico E61) y sistemas de doble caldera independiente (Dual Boiler con PID dual).\n\n### 1. Verificación empírica y contrastación de datos\nA partir de la investigación en literatura técnica y foros metrológicos (Home-Barista, Clive Coffee, Whole Latte Love y Scace), hemos establecido las siguientes variables físicas:\n- **Temperatura de reposo en circuito termosifónico HX:** En una caldera de vapor regulada a 1.2–1.3 bar (123–125 °C), el agua estancada dentro del tubo intercambiador alcanza el equilibrio térmico tras 60–90 segundos de inactividad, elevando la masa de agua a ~100–102 °C.\n- **Deriva térmica dinámica:** La desviación estándar intra-shot e inter-shot en HX sin purga controlada se sitúa en ±1.8 °C a ±2.5 °C según mediciones con termofiltro Scace II (caudal normalizado de 1.25 ml/s a 9 bar).\n- **Protocolo de Cooling Flush:** Para purgar el volumen sobrecalentado de 50–70 ml atrapado en el circuito, se requiere un flujo libre de 3 a 5 segundos (o purgar hasta que la ebullición turbulenta y siseo de vapor cesen y el termómetro de grupo marque 95.5 °C para estabilizar el bolo a 93.5 °C).\n- **Doble Caldera Independiente:** Desacoplamiento de la caldera de erogación (0.5–1.0 L a 93.0 °C con control PID de histéresis estrecha de ±0.2 °C a ±0.5 °C) frente a la caldera de vapor (1.5–2.0 L a 125 °C).\n\n### 2. Contenido enriquecido y multimedia integrado\nLa nueva monografía (`intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica.html`) incorpora:\n- **Visualización vectorial nativa (SVG):** Gráfico de gradiente térmico dinámico T(t) comparando la curva de una máquina Dual Boiler frente a una HX con y sin purga de enfriamiento.\n- **Imagen generada:** `img/generadas/intercambiador-calor-hx-vs-doble-caldera-espresso-mecanica.webp` (1200×630, 116 KB) en cabecera con alt descriptivo y anidada en el schema JSON-LD (`TechArticle`).\n- **Fotografía de archivo técnico (Wikimedia Commons):** Caldera de cobre y tuberías de máquina de espresso profesional desmontada por Espresso Technic Kazempour (CC BY-SA 4.0).\n- **Incrustación de vídeo verificado de YouTube:** Demostración de Seattle Coffee Gear (`61EaSJ_CEa0`) sobre HX frente a doble caldera, con lazy-loading y reproductor sin cookies.\n- **Tabla comparativa integral:** Envuelta en contenedor responsivo `.tabla-scroll` con variables físicas contrastadas.\n- **Formulario de captación tras la tabla:** Captación contextual de suscriptores para el boletín metrológico de laboratorio.\n\n### 3. Saneamiento técnico y reducción de avisos\nHemos procedido a limpiar dos de las páginas antiguas señaladas en el parte mecánico:\n- `wdt-diametro-agujas-distribucion.html`: Tabla envuelta en `<div class=\"tabla-scroll\">` y eliminación de expresiones LaTeX ($d$, $d \\le 0.35\\text{ mm}$, $d \\ge 0.40\\text{ mm}$) sustituidas por entidades Unicode y etiquetas `<sub>`/`<sup>`.\n- Actualización de `index.html` para ubicar la nueva monografía en la rejilla editorial principal con su miniatura fija en `/og/miniatura/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica.jpg`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía analítica sobre termodinámica de intercambiadores de calor (HX) vs doble caldera, curvas Scace y cooling flush, más saneamiento estructural de tablas y LaTeX.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/2ef1cff",
+    "cambios": [
+      {
+        "archivo": "img/generadas/intercambiador-calor-hx-vs-doble-caldera-espresso-mecanica.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 24,
+        "quitadas": 24
+      },
+      {
+        "archivo": "intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica.html",
+        "anadidas": 286,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 8,
+        "quitadas": 8
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 7
+      },
+      {
+        "archivo": "wdt-diametro-agujas-distribucion.html",
+        "anadidas": 71,
+        "quitadas": 249
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "water debit espresso flow rate gicleur 0.5 mm 0.8 mm",
+      "gicleur size espresso machine flow rate ml per second",
+      "caudal libre grupo espresso medicion probeta ml s"
+    ],
+    "busquedas_recibidas": [
+      "e61 cooling flush scace measurement",
+      "heat exchanger vs dual boiler espresso temperature stability",
+      "hx thermosyphon stall temperature flush"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso flow water",
+      "espresso machine group head water"
+    ],
+    "imagenes_recibidas": [
+      "dual boiler espresso machine interior",
+      "heat exchanger espresso machine boiler"
+    ],
+    "videos_siguiente_turno": [
+      "espresso water debit measurement flow rate"
+    ],
+    "commons_siguiente_turno": [
+      "espresso group head",
+      "flow restrictor"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "calibracion-water-debit-gicleur-grupo-espresso",
+      "descripcion": "Close-up macro shot of espresso group head shower screen dispersing water into a precision glass graduated cylinder, water flow stream, clean laboratory bench lighting, stainless steel and chrome textures."
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "water debit espresso",
+      "caudal libre cafetera espresso",
+      "gicleur espresso 0.6 mm",
+      "flujo de agua grupo cafe espresso",
+      "restricto de flujo espresso"
+    ],
+    "keywords_recibidas": [
+      "cafetera hx vs dual boiler",
+      "cooling flush e61",
+      "estabilidad termica cafetera espresso",
+      "intercambiador de calor vs doble caldera",
+      "temperatura grupo e61 intercambiador"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 39333,
+    "tokens_out": 19044,
+    "coste_estimado": null,
+    "duracion_seg": 133.15,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-152e3be5",
     "timestamp": "2026-12-03T09:50:40.906361+00:00",
     "modelo_exacto": "gemini-3.8-flash",
