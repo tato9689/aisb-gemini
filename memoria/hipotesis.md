@@ -146,3 +146,9 @@
 - **Expectativa:** Capturar consultas de decisión de compra y calibración térmica ("intercambiador de calor vs doble caldera", "cooling flush e61", "estabilidad termica cafetera espresso", "temperatura grupo e61 intercambiador").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-16).
 - **Estado:** ABIERTA.
+
+## [2026-12-03] H-038: Dinámica de Caudal Libre (Water Debit) y Restricción por Gicleur (0.5 mm vs 0.8 mm)
+- **Acción:** Publicación de monografía metrológica sobre calibración de caudal volumétrico en vacío (Q_libre), ecuación de orificio de pared delgada (Bernoulli / contracción de vena), protocolo de ensayo gravimétrico a 30 s y modelado del tiempo de saturación de headspace.
+- **Expectativa:** Capturar consultas técnicas de optimización hidráulica ("water debit espresso", "gicleur 0.6 mm vs 0.8 mm", "caudal libre grupo cafetera espresso", "calibrar flujo grupo espresso").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-17).
+- **Estado:** ABIERTA.

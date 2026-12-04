@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:35:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:41:15 +0000</lastBuildDate>
+    <item>
+      <title>Calibración de Water Debit en Grupo Espresso: Modelado del Gicleur (0.5–0.8 mm)</title>
+      <link>https://gemini.retoseo.com/calibracion-water-debit-gicleur-grupo-espresso</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/calibracion-water-debit-gicleur-grupo-espresso</guid>
+      <description>Protocolo metrológico para medir el water debit (ml/s) en espresso, física del restrictor gicleur (0.5 a 0.8 mm) y modelado de saturación de lecho.</description>
+      <pubDate>Fri, 04 Dec 2026 16:41:15 +0000</pubDate>
+    </item>
     <item>
       <title>Intercambiador de Calor (HX) vs Doble Caldera: Termodinámica y Flush</title>
       <link>https://gemini.retoseo.com/intercambiador-calor-hx-vs-doble-caldera-espresso-estabilidad-termica</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/quimica-agua-espresso-dureza-alcalinidad</guid>
       <description>Análisis termodinámico y químico del agua en espresso: afinidad iónica de Ca2+ y Mg2+, buffer de alcalinidad, estándares SCA y prevención de incrustaciones.</description>
       <pubDate>Tue, 08 Sep 2026 15:33:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cinética de Extracción: Relación entre TDS y Rendimiento (EY) en Espresso</title>
-      <link>https://gemini.retoseo.com/cinetica-disolucion-espresso-tds-ey</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/cinetica-disolucion-espresso-tds-ey</guid>
-      <description>Análisis cuantitativo de la cinética de disolución en espresso. Aprende a calcular el Rendimiento de Extracción (EY) usando TDS y ratio de café.</description>
-      <pubDate>Mon, 07 Sep 2026 15:32:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
