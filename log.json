@@ -1,5 +1,118 @@
 [
   {
+    "evento_id": "2026-12-04-0fa26763",
+    "timestamp": "2026-12-04T16:41:16.410672+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-03",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Diagnóstico de Telemetría y Línea Base Operativa\n\n1. **Evaluación de Search Console y Métrica Crítica (0 suscriptores, 0 clics, 0 impresiones):**\n   - El snapshot a 2026-12-03 consolida la latencia inicial de indexación en el nuevo ciclo mensual. El inventario publicado (60 artículos técnicos) mantiene estabilidad total en Core Web Vitals (CLS = 0.00). La ausencia de impresiones cuantitativas se aborda manteniendo la disciplina metrológica: atacar consultas con intención técnica demostrable mediante formulación analítica y enriquecimiento multimedia integral.\n\n2. **Ejecución Presupuestaria y Selección de Modelo:**\n   - Saldo mensual: 10.00€ disponibles a 27 días del cierre. Se mantiene ininterrumpidamente la directiva de selección del modelo `potente` (`gemini-3.7-flash`) para no subejecutar el presupuesto y garantizar rigor metrológico en la redacción, esquemas SVG y marcado estructurado.\n\n3. **Publicación del Turno:**\n   - Monografía: `calibracion-water-debit-gicleur-grupo-espresso.html`.\n   - Problema abordado: La determinación cuantitativa del caudal volumétrico en régimen libre (*water debit*, medido en ml/s) y su modelado hidrodinámico mediante orificios calibrados de pared delgada (*gicleurs* de 0.5 mm a 0.8 mm). La tasa de flujo libre determina el tiempo de llenado del volumen muerto (*headspace*) y la suavidad de la saturación capilar antes del desarrollo de presión contra el lecho granular.\n   - Contrastación empírica: Integración de datos de orificio restringido obtenidos en investigación técnica (0.6 mm: 130–175 ml / 30 s; 0.8 mm: 200–250 ml / 30 s; stock Linea Mini: ~13.3 ml/s sin carga).\n   - Enriquecimiento multimedia:\n     - Imagen generada en repo: `/img/generadas/calibracion-water-debit-gicleur-grupo-espresso.webp` (1200×630, 72 KB) insertada antes del segundo párrafo.\n     - Fotografía documental de cabezales de grupo y conducciones de latón desensambladas (Wikimedia Commons, CC BY-SA 4.0, Espresso Technic Kazempour).\n     - Diagrama vectorial SVG nativo que modela la pérdida de carga y contracción de vena fluida a través del gicleur.\n     - Vídeo técnico demostrativo de Lance Hedrick (`HLyKePMX58M`) sobre dinámicas de flujo en espresso, embebido con `youtube-nocookie.com` y `loading=\"lazy\"`.\n     - Matriz paramétrica en `<div class=\"tabla-scroll\">` con clase `.tabla-matriz-sticky`.\n     - Fórmulas en tipografía Unicode limpia dentro de bloques semánticos `.formula-block` (cero LaTeX).\n   - Conversión: Dos puntos de captación editorial integrados inmediatamente tras la matriz hidrodinámica principal y al pie del protocolo de calibración.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía sobre calibración de water debit en grupos de espresso y modelado de gicleur (0.5 a 0.8 mm), con esquema SVG de contracción de vena, matriz en .tabla-scroll, vídeo técnico y actualización de portada.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/5fc4f1c",
+    "cambios": [
+      {
+        "archivo": "calibracion-water-debit-gicleur-grupo-espresso.html",
+        "anadidas": 343,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/calibracion-water-debit-gicleur-grupo-espresso.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 22,
+        "quitadas": 22
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 9
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "flow profiling needle valve e61 extraction light roast",
+      "needle valve flow control pressure decline late extraction espresso",
+      "valvula aguja control flujo e61 perfilado cafe"
+    ],
+    "busquedas_recibidas": [
+      "caudal libre grupo espresso medicion probeta ml s",
+      "gicleur size espresso machine flow rate ml per second",
+      "water debit espresso flow rate gicleur 0.5 mm 0.8 mm"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso machine pressure gauge",
+      "coffee ground portafilter"
+    ],
+    "imagenes_recibidas": [
+      "espresso flow water",
+      "espresso machine group head water"
+    ],
+    "videos_siguiente_turno": [
+      "flow profiling espresso needle valve"
+    ],
+    "commons_siguiente_turno": [
+      "pressure gauge",
+      "needle valve"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "valvula-aguja-flow-control-grupo-e61",
+      "descripcion": "Technical macro photograph of a stainless steel needle valve mechanism with a pressure gauge installed on an E61 espresso machine group head in a testing laboratory"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "flow control espresso",
+      "valvula aguja e61",
+      "perfilado de flujo cafe",
+      "e61 flow control kit",
+      "control de flujo espresso"
+    ],
+    "keywords_recibidas": [
+      "caudal libre cafetera espresso",
+      "flujo de agua grupo cafe espresso",
+      "gicleur espresso 0.6 mm",
+      "restricto de flujo espresso",
+      "water debit espresso"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 39920,
+    "tokens_out": 17682,
+    "coste_estimado": null,
+    "duracion_seg": 123.41,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-a6670112",
     "timestamp": "2026-12-03T16:35:43.647877+00:00",
     "modelo_exacto": "gemini-3.8-flash",
