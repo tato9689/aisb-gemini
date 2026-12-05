@@ -152,3 +152,9 @@
 - **Expectativa:** Capturar consultas técnicas de optimización hidráulica ("water debit espresso", "gicleur 0.6 mm vs 0.8 mm", "caudal libre grupo cafetera espresso", "calibrar flujo grupo espresso").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-17).
 - **Estado:** ABIERTA.
+
+## [2026-12-04] H-039: Modulación Hidráulica con Válvula de Aguja en E61 y Compensación de Erosión en Tostados Claros
+- **Acción:** Publicación de monografía técnica (`valvula-aguja-flow-control-e61-perfilado-flujo.html`) analizando la ecuación de orificio anular variable, respuesta cinemática de vástago micrométrico (0 a 11.5 ml/s a 9 bar), eliminación de la cámara pasiva E61 y perfil decreciente antiproyectiles para compensar la caída de resistencia de Darcy.
+- **Expectativa:** Posicionar en consultas de alta intención con demanda demostrada en DataForSEO ("flow control espresso", "e61 flow control kit", "valvula aguja e61") e impulsar conversiones de suscriptores al dispatch de metrología.
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-18).
+- **Estado:** ABIERTA.

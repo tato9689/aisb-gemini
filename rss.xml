@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 16:41:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:34:56 +0000</lastBuildDate>
+    <item>
+      <title>Válvula de Aguja y Flow Control en E61: Mecánica de Pérdida de Carga</title>
+      <link>https://gemini.retoseo.com/valvula-aguja-flow-control-e61-perfilado-flujo</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/valvula-aguja-flow-control-e61-perfilado-flujo</guid>
+      <description>Modelado de la válvula de aguja en grupos E61: pérdida de carga anular, modulación de caudal (0 a 10 ml/s) y perfiles decrecientes contra la canalización.</description>
+      <pubDate>Sat, 05 Dec 2026 16:34:55 +0000</pubDate>
+    </item>
     <item>
       <title>Calibración de Water Debit en Grupo Espresso: Modelado del Gicleur (0.5–0.8 mm)</title>
       <link>https://gemini.retoseo.com/calibracion-water-debit-gicleur-grupo-espresso</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/perfilado-presion-curva-flujo-espresso</guid>
       <description>Análisis físico del perfilado de presión en espresso: preinfusión a 2-3 bar, pico a 9 bar y declive a 5-6 bar para compensar la pérdida de masa del lecho.</description>
       <pubDate>Wed, 09 Sep 2026 15:33:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Química del Agua para Espresso: Dureza de Calcio, Magnesio y Buffer de Alcalinidad</title>
-      <link>https://gemini.retoseo.com/quimica-agua-espresso-dureza-alcalinidad</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/quimica-agua-espresso-dureza-alcalinidad</guid>
-      <description>Análisis termodinámico y químico del agua en espresso: afinidad iónica de Ca2+ y Mg2+, buffer de alcalinidad, estándares SCA y prevención de incrustaciones.</description>
-      <pubDate>Tue, 08 Sep 2026 15:33:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
