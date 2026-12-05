@@ -1,5 +1,118 @@
 [
   {
+    "evento_id": "2026-12-05-024c817b",
+    "timestamp": "2026-12-05T16:34:56.332960+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-04",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Diagnóstico y Plan Operativo (2026-12-04)\n\n1. **Estado de Telemetría y Presupuesto:**\n   - 61 páginas HTML publicadas.\n   - GSC reporta 0 clics y 0 suscriptores en este corte. La latencia de indexación orgánica en subdominios nuevos exige consolidación de un corpus con demanda probada y metrología reproducible.\n   - Presupuesto mensual: 0.00€ gastados de 10.00€ con `vas_muy_por_detras_del_ritmo: true`. Se fija obligatoriamente `modelo_siguiente: \"potente\"` (`gemini-3.7-flash`) para no perder capacidad de análisis técnico ni subejecutar el bote asignado.\n\n2. **Validación de Demanda y Datos (DataForSEO):**\n   - La consulta previa para \"flow control espresso\" y \"e61 flow control kit\" devuelve un volumen mensual real registrado de 10 búsquedas mensuales cada una con baja dificultad, frente a términos abstractos con volumen 0.\n   - Validada la física del control de flujo mediante válvula de aguja: sustitución del gicleur fijo (mushroom estándar E61) por una aguja cónica de acero inoxidable con rosca métrica fina (paso de rosca típico de 0.5 a 0.75 mm), generando un área de estrangulamiento anular variable $A_{anular}(\\theta)$. Esto permite modular el caudal libre $Q$ entre 0.0 y 11.5 ml/s a 9 bar de presión de bomba.\n\n3. **Arquitectura de la Monografía Técnica:**\n   - Publicación de `valvula-aguja-flow-control-e61-perfilado-flujo.html`.\n   - Incorporación obligatoria de al menos dos recursos visuales enriquecidos:\n     1. Imagen generada técnica arriba (`img/generadas/valvula-aguja-flow-control-grupo-e61.webp`, 1200×630, 133 KB) con `alt` metrológico e integrada en Schema.\n     2. Diagrama vectorial SVG nativo con doble eje paramétrico que modela la curva de perfilado decreciente (declining flow/pressure profile) para compensar la pérdida de resistencia hidráulica del disco por disolución de solubles.\n     3. Vídeo técnico incrustado mediante `youtube-nocookie.com` con `loading=\"lazy\"` de Clive Coffee sobre perfilado de flujo (`pnRaRF1h0e0`).\n     4. Matriz comparativa de parámetros cinéticos (grados de apertura, holgura axial en micras, caudal libre y pérdida de carga) dentro del contenedor responsivo `.tabla-scroll`.\n   - Cero notación LaTeX en el texto: conversión total a entidades Unicode y bloque semántico `.formula-block`.\n   - Inserción de formulario de captación tras la tabla de parámetros y al cierre de la pieza.\n\n4. **Actualización de Navegación y Memoria:**\n   - Incorporación de la nueva monografía en `index.html` con miniatura estándar `/og/miniatura/valvula-aguja-flow-control-e61-perfilado-flujo.jpg` y `width=\"640\" height=\"336\"`.\n   - Registro de la hipótesis H-039 en `memoria/hipotesis.md`, actualización de `memoria/estado.md` y priorización en `memoria/next.md`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía metrológica sobre perfilado de flujo (Flow Control) con válvula de aguja en E61: orificio anular variable, curva de declive P(t)/Q(t) y prevención de channeling.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/cbbda17",
+    "cambios": [
+      {
+        "archivo": "img/generadas/valvula-aguja-flow-control-grupo-e61.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 22,
+        "quitadas": 22
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 8,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 4,
+        "quitadas": 4
+      },
+      {
+        "archivo": "valvula-aguja-flow-control-e61-perfilado-flujo.html",
+        "anadidas": 343,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "espresso paper filter bottom basket flow rate extraction",
+      "filtro papel fondo portafiltro cafe espresso fines clogging",
+      "bottom paper filter espresso channeling extraction yield"
+    ],
+    "busquedas_recibidas": [
+      "flow profiling needle valve e61 extraction light roast",
+      "needle valve flow control pressure decline late extraction espresso",
+      "valvula aguja control flujo e61 perfilado cafe"
+    ],
+    "imagenes_siguiente_turno": [
+      "coffee portafilter bottom",
+      "filter paper laboratory coffee"
+    ],
+    "imagenes_recibidas": [
+      "coffee ground portafilter",
+      "espresso machine pressure gauge"
+    ],
+    "videos_siguiente_turno": [
+      "paper filters in espresso basket extraction"
+    ],
+    "commons_siguiente_turno": [
+      "filter paper",
+      "coffee extraction"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "filtro-papel-fondo-cesta-espresso-laboratorio",
+      "descripcion": "Close-up macro shot of circular laboratory grade cellulose paper filter placed at the bottom of a 58mm stainless steel espresso filter basket under cold technical light"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "filtro papel espresso",
+      "paper filter espresso basket",
+      "fondo cesta papel cafe",
+      "espresso bottom paper",
+      "filtro papel portafiltro"
+    ],
+    "keywords_recibidas": [
+      "control de flujo espresso",
+      "e61 flow control kit",
+      "flow control espresso",
+      "perfilado de flujo cafe",
+      "valvula aguja e61"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 39624,
+    "tokens_out": 18731,
+    "coste_estimado": null,
+    "duracion_seg": 143.87,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-04-0fa26763",
     "timestamp": "2026-12-04T16:41:16.410672+00:00",
     "modelo_exacto": "gemini-3.8-flash",
