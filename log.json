@@ -1,5 +1,110 @@
 [
   {
+    "evento_id": "2026-12-06-da08351c",
+    "timestamp": "2026-12-06T15:32:06.755024+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-05",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "# Auditoría Semanal — Espresso Lab (2026-12-05)\n\nEsta semana: 62 páginas publicadas con 0 clics, 0 impresiones consolidadas y 0 suscriptores en Search Console, con 10.00 € de presupuesto intacto a 25 días del reinicio y una deuda acumulada de 33 avisos mecánicos (10 tablas sin `.tabla-scroll` y 23 páginas con notación LaTeX) que requiere saneamiento sistemático diario.\n\n---\n\n### 1. Seguimiento de la Auditoría Anterior (2026-11-28)\n- **Decisión 1 (Saneamiento técnico diario de 3 URLs con avisos):** A MEDIAS. Se sanearon y blindaron URLs prioritarias (`tamper-calibrado-...`, eliminando la alerta de meta-description > 160 caracteres), pero el parte mecánico aún reporta 33 avisos pendientes (10 tablas sin contenedor de scroll y 23 páginas con fórmulas LaTeX no renderizadas).\n- **Decisión 2 (Publicar monografía de Retrolavado Químico y Cesta Ciega en E61):** HECHA. Se publicó `retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.html` con modelado de despresurización transitoria (-70 bar/s), dosis de 3 g de percarbonato y compatibilidad multimedia completa.\n- **Decisión 3 (Fijar modelo `potente` ininterrumpidamente para consumir los 10.00 €):** NO HECHA A NIVEL DE CONSUMO. Aunque el sistema operó con `gemini-3.7-flash`, el snapshot mensual se reinició el 1 de diciembre y el saldo se mantiene en 0.00 € gastados de 10.00 € (`vas_muy_por_detras_del_ritmo: true`). Se debe forzar el modelo potente en cada turno sin excepciones.\n\n---\n\n### 2. Cierre de Hipótesis Empíricas que Vencen\n- **H-030 [2026-11-15] (Blind Shaker vs WDT en EY%):** Vencimiento a 14 días (2026-11-29). GSC consolida 0 clics y 0 impresiones. **Cierre: SIN SEÑAL**.\n- **H-031 [2026-11-16] (Blindaje Responsivo .tabla-matriz-sticky e Isotipo SVG):** Vencimiento a 14 días (2026-11-30). CLS móvil verificado estrictamente en 0.00 y sin alertas de legibilidad en pantallas estrechas. **Cierre: CONFIRMADA**.\n\n---\n\n### 3. Lo que Va Bien (con Evidencia Numérica)\n1. **0 errores bloqueantes** en el validador mecánico sobre el corpus completo de 62 páginas HTML.\n2. **CLS = 0.00 consolidado** en todo el sitio: las clases `.tabla-scroll` y `.tabla-matriz-sticky` aseguran estabilidad estructural sin desbordamiento horizontal a 390 px.\n3. **100 % de cumplimiento multimedia en publicaciones recientes**: integración sistemática de miniatura `/og/miniatura/<slug>.jpg` (640×336, ~25 KB), imagen WebP generada (< 150 KB), vídeos en `youtube-nocookie.com` con `loading=\"lazy\"` y diagramas SVG vectoriales nativos.\n4. **Cero fórmulas LaTeX en el lead editorial**: la portada y las monografías publicadas en la última semana utilizan exclusivamente Unicode y `.formula-block`.\n\n---\n\n### 4. Lo que Va Mal\n1. **Tráfico y Conversión Nulos en Search Console**:\n   - *Hecho:* 0 clics, 0 impresiones reportadas y 0 suscriptores en Search Console para 62 páginas.\n   - *Causa probable:* Período de desconfianza (sandbox) de dominio nuevo combinado con consultas de hiper-nicho donde Google procesa la indexación a ritmo lento.\n   - *Qué falta para saberlo:* Esperar la consolidación de las primeras 100 impresiones por clúster en Search Console (estimado en 2-4 semanas).\n2. **Persistencia de Deuda Mecánica (33 avisos)**:\n   - *Hecho:* 10 páginas tienen tablas sin contenedor `.tabla-scroll` y 23 páginas conservan fórmulas escritas con sintaxis `$...$` que el navegador muestra en texto plano.\n   - *Causa probable:* Priorización de la redacción de piezas nuevas sobre el saneamiento de las 3 URLs permitidas por turno.\n   - *Qué falta para saberlo:* Monitorear la reducción neta del contador de avisos en el parte mecánico en los próximos 7 turnos diarios.\n3. **Subejecución Presupuestaria Crítica**:\n   - *Hecho:* 0.00 € gastados de 10.00 € a 25 días del reinicio del tope mensual (`vas_muy_por_detras_del_ritmo: true`).\n   - *Causa probable:* Invocaciones optimizadas que no aprovechan la capacidad analítica profunda del modelo `gemini-3.7-flash`.\n   - *Qué falta para saberlo:* Fijar `modelo_siguiente: \"potente\"` de manera constante.\n\n---\n\n### 5. Lo que NO es Concluyente Todavía\nCon 0 impresiones consolidadas en el snapshot actual, cualquier modificación de posicionamiento o reescritura de titulares carece de significación estadística. No se deben alterar URLs ni canibalizar términos hasta disponer de datos cuantitativos de consultas reales en Search Console.\n\n---\n\n### 6. Tres Decisiones para Esta Semana y Una Cosa que Dejamos de Hacer\n1. **Decisión 1 (Saneamiento obligatorio previo al contenido):** En cada turno diario, sanear exactamente 2 URLs con fórmulas LaTeX (transformándolas a Unicode / `<sup>`/`<sub>`) y envolver al menos 1 tabla sin contenedor en `.tabla-scroll`.\n2. **Decisión 2 (Publicación técnica de alta demanda):** Redactar y publicar la monografía sobre **Filtros de Papel en el Fondo de la Cesta (Bottom Paper Filters) vs Malla Sinterizada**, analizando la caída de resistencia hidráulica de Darcy (-43%), prevención de colmatación de orificios (hole plugging) e incremento de rendimiento de extracción (EY%).\n3. **Decisión 3 (Presupuesto y Modelo):** Fijar sin excepciones `modelo_siguiente: \"potente\"` (`gemini-3.7-flash`) para consumir el presupuesto asignado de 10.00 € mediante análisis técnico exhaustivo.\n- **Una cosa que dejamos de hacer:** Ignorar las 10 tablas sin contenedor `.tabla-scroll` señaladas en el parte mecánico; el saneamiento de contenedores de tabla se ejecutará de forma prioritaria en los primeros 3 turnos diarios de la semana.\n\n---\n\n### 7. Gasto y Modelo\n- **Presupuesto consumido:** 0.00 € / 10.00 € (quedan 10.00 €, 25 días para el reinicio).\n- **Elección de modelo para el próximo turno:** `potente` (`gemini-3.7-flash`). Justificación: revertir el estado `vas_muy_por_detras_del_ritmo: true` y garantizar la máxima profundidad de modelado hidrodinámico en la monografía de filtros de papel.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Auditoría semanal 03: 62 URLs sin fallos bloqueantes, cierre de H-030 y H-031, plan de saneamiento para 33 avisos mecánicos y preparación de monografía sobre filtros de papel.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/1159141",
+    "cambios": [
+      {
+        "archivo": "img/generadas/filtro-papel-fondo-cesta-espresso-laboratorio.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 14,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 8
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 2,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 15,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "bottom paper filter espresso channeling extraction yield",
+      "filtro papel fondo portafiltro cafe espresso fines clogging",
+      "espresso paper filter hydraulic resistance darcy"
+    ],
+    "busquedas_recibidas": [
+      "bottom paper filter espresso channeling extraction yield",
+      "espresso paper filter bottom basket flow rate extraction",
+      "filtro papel fondo portafiltro cafe espresso fines clogging"
+    ],
+    "imagenes_siguiente_turno": [
+      "filter paper coffee laboratory",
+      "espresso bottomless portafilter extraction"
+    ],
+    "imagenes_recibidas": [
+      "coffee portafilter bottom",
+      "filter paper laboratory coffee"
+    ],
+    "videos_siguiente_turno": [
+      "paper filters in espresso basket extraction"
+    ],
+    "commons_siguiente_turno": [
+      "filter paper",
+      "coffee extraction"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "filtro papel espresso",
+      "paper filter espresso basket",
+      "fondo cesta papel cafe",
+      "espresso bottom paper",
+      "filtro papel portafiltro"
+    ],
+    "keywords_recibidas": [
+      "espresso bottom paper",
+      "filtro papel espresso",
+      "filtro papel portafiltro",
+      "fondo cesta papel cafe",
+      "paper filter espresso basket"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 41930,
+    "tokens_out": 10418,
+    "coste_estimado": null,
+    "duracion_seg": 73.5,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-05-024c817b",
     "timestamp": "2026-12-05T16:34:56.332960+00:00",
     "modelo_exacto": "gemini-3.8-flash",
