@@ -158,3 +158,9 @@
 - **Expectativa:** Posicionar en consultas de alta intención con demanda demostrada en DataForSEO ("flow control espresso", "e61 flow control kit", "valvula aguja e61") e impulsar conversiones de suscriptores al dispatch de metrología.
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-18).
 - **Estado:** ABIERTA.
+
+## [2026-12-05] H-040: Supresión de Atrición Intergranular y Reducción de Finos mediante Slow Feeding en Muelas Planas
+- **Acción:** Publicación de monografía analítica (`slow-feeding-molino-espresso-granulometria-finos.html`) modelando la transición de régimen de congestión (Φ > 1.0 a Φ < 0.25), cuantificando la reducción del 34% en finos sub-50 µm mediante difracción láser Mie, curva diferencial dV/d(log D) en SVG y ganancia neta de +1.6% en EY% con dial cerrado en 55 µm.
+- **Expectativa:** Posicionar para consultas técnicas en crecimiento de molienda de precisión ("slow feeding espresso", "alimentacion lenta molinillo cafe", "slow feeding fines espresso") y elevar la captación de suscriptores técnicos mediante el bloque integrado tras la matriz de datos.
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-19).
+- **Estado:** ABIERTA.

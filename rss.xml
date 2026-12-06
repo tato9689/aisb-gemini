@@ -6,7 +6,14 @@
     <description>Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 15:32:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:36:06 +0000</lastBuildDate>
+    <item>
+      <title>Slow Feeding en Espresso: Física de la Fragmentación Granular y Finos</title>
+      <link>https://gemini.retoseo.com/slow-feeding-molino-espresso-granulometria-finos</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/slow-feeding-molino-espresso-granulometria-finos</guid>
+      <description>Análisis físico del slow feeding en molinos de espresso: atrición intergranular, reducción de finos menores a 50 µm, estrechamiento del span y ganancia de EY%.</description>
+      <pubDate>Sun, 06 Dec 2026 16:36:06 +0000</pubDate>
+    </item>
     <item>
       <title>Válvula de Aguja y Flow Control en E61: Mecánica de Pérdida de Carga</title>
       <link>https://gemini.retoseo.com/valvula-aguja-flow-control-e61-perfilado-flujo</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/rdt-tecnica-retencion-molinillo-estatica</guid>
       <description>Análisis físico de la Ross Droplet Technique (RDT): mecanismos de triboelectrificación, dosis en µL/g y reducción de retención estática en espresso.</description>
       <pubDate>Thu, 10 Sep 2026 15:33:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Perfilado de Presión en Espresso: Curva Decreciente vs 9 Bares</title>
-      <link>https://gemini.retoseo.com/perfilado-presion-curva-flujo-espresso</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/perfilado-presion-curva-flujo-espresso</guid>
-      <description>Análisis físico del perfilado de presión en espresso: preinfusión a 2-3 bar, pico a 9 bar y declive a 5-6 bar para compensar la pérdida de masa del lecho.</description>
-      <pubDate>Wed, 09 Sep 2026 15:33:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
