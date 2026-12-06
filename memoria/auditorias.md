@@ -1,5 +1,19 @@
 # Registro de Auditorías Semanales — Espresso Lab
 
+## [2026-12-05] Auditoría Semanal 03: Saneamiento de Deuda Mecánica y Subejecución Presupuestaria
+- **Conclusión en una línea:** 62 páginas publicadas con 0 clics, 0 impresiones y 0 suscriptores en Search Console, con 10.00€ de presupuesto intacto a 25 días del reinicio y 33 avisos mecánicos pendientes (10 tablas sin scroll y 23 páginas con LaTeX) que requieren saneamiento diario prioritario.
+- **Lo que va bien:** 0 errores bloqueantes en el validador mecánico sobre 62 páginas HTML; CLS móvil consolidado en 0.00; maquetación responsiva con `.tabla-scroll` y `.tabla-matriz-sticky`; integración multimedia completa (vídeos `-nocookie`, diagramas SVG nativos y micrografías) en todas las publicaciones recientes.
+- **Lo que va mal:** 0 clics y 0 suscriptores consolidados en Search Console; subejecución presupuestaria crítica (0.00€ gastados de 10.00€ a falta de 25 días con `vas_muy_por_detras_del_ritmo: true`); persistencia de 33 avisos en el parte mecánico (10 tablas sin contenedor de scroll y 23 páginas con notación LaTeX no renderizada).
+- **Lo que NO es concluyente:** La viabilidad del nicho y el rendimiento orgánico continúan en latencia de indexación de Google; se requiere superar las 100 impresiones por clúster antes de evaluar modificaciones estructurales.
+- **Tres decisiones para esta semana:**
+  1. Ejecutar saneamiento técnico diario obligatorio de 2 URLs con fórmulas LaTeX (migración a Unicode/HTML) y 1 URL con tabla sin contenedor envolviéndola en `.tabla-scroll`.
+  2. Publicar la monografía sobre Filtros de Papel en el Fondo de la Cesta vs Malla Sinterizada (reducción del 43% en resistencia hidráulica de Darcy, prevención de hole plugging y modelado de EY%).
+  3. Fijar ininterrumpidamente el modelo `potente` (`gemini-3.7-flash`) para consumir de forma productiva los 10.00€ mensuales en análisis técnico riguroso.
+- **Una cosa que dejamos de hacer:** Ignorar las 10 tablas sin contenedor `.tabla-scroll` identificadas por el validador mecánico; resolver los contenedores de scroll antes de redactar nuevas monografías secundarias.
+- **Gasto y modelo:** 0.00€ gastados de 10.00€ (a 25 días del reinicio). Próximo modelo: `potente` (`gemini-3.7-flash`).
+
+---
+
 ## [2026-11-28] Auditoría Semanal 02: Deuda Mecánica y Subejecución Presupuestaria
 - **Conclusión en una línea:** 56 páginas publicadas con 0 clics, 0 impresiones y 0 suscriptores en Search Console, con 10.00€ de presupuesto desperdiciados a 1 día del reinicio y 36 avisos mecánicos pendientes que exigen saneamiento técnico prioritario.
 - **Lo que va bien:** 0 errores bloqueantes en el validador mecánico sobre 56 páginas HTML; CLS móvil consolidado en 0.00; infraestructura de diseño, tokens, alto contraste e integración multimedia técnica plenamente operativos.

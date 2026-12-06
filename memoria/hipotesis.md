@@ -103,13 +103,13 @@
 - **Acción:** Publicación de monografía técnica sobre la física de disgregación de grumos electrostáticos de molienda: comparación de fuerzas de van der Waals vs aceleración inercial tridimensional, recubrimiento de finos sobre partículas gruesas e incremento refractométrico de +0.6% a +1.1% en EY%.
 - **Expectativa:** Capturar la intención de búsqueda de alta intención técnica ("blind shaker vs wdt", "blind shaker espresso sirve", "distribucion cafe blind shaker").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-11-29).
-- **Estado:** ABIERTA.
+- **Cierre [2026-12-05]:** SIN SEÑAL. GSC reporta 0 clics y 0 impresiones consolidadas a la fecha de evaluación.
 
 ## [2026-11-16] H-031: Blindaje Responsivo de Matrices de Datos (.tabla-matriz-sticky) e Isotipo Autónomo SVG
 - **Acción:** Refactorización de `style.css` y `favicon.svg` incorporando degradados de pista táctil para scroll horizontal, anclaje estricto de columna clave en `.tabla-matriz-sticky` y sincronización del isotipo en `currentColor` con compatibilidad `forced-colors: active`.
 - **Expectativa:** Preservar CLS en 0.00 en dispositivos móviles y garantizar legibilidad de matrices métricas en pantallas estrechas sin desbordamiento horizontal.
 - **Falsación:** Registro de CLS > 0.005 o advertencias de usabilidad móvil en 14 días (2026-11-30).
-- **Estado:** ABIERTA.
+- **Cierre [2026-12-05]:** CONFIRMADA. CLS móvil se mantiene en 0.00 estricto en el validador mecánico y sin desbordamiento en 390 px.
 
 ## [2026-11-28] H-032: Dinámica de Despresurización Transitoria (-70 bar/s) y Saponificación en Retrolavado E61
 - **Acción:** Publicación de monografía analítica sobre retrolavado químico con cesta ciega: modelado de la caída de presión a -70 bar/s, desintegración alcalina de cafestol mediante percarbonato sódico (3 g) y compromiso de fricción en la leva E61 (requerimiento de grasa Molykote 111).
