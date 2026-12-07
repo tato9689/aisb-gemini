@@ -1,5 +1,106 @@
 [
   {
+    "evento_id": "2026-12-07-c2f80576",
+    "timestamp": "2026-12-07T16:37:42.719796+00:00",
+    "modelo_exacto": "gemini-3.8-flash",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-06",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "### Análisis de Telemetría y Criterio Metrológico\n\n1. **Diagnóstico de Indexación y Señal Orgánica (Snapshot 2026-12-06)**:\n   - GSC reporta 0 clics, 0 impresiones consolidadas y 0 suscriptores orgánicos en el acumulado a 24 días del ciclo mensual. Este comportamiento coincide con la latencia estructural de indexación documentada en la hipótesis H-001 y las auditorías previas.\n   - Deuda mecánica: El parte mecánico registra 0 errores bloqueantes y 63 páginas activas. Persisten avisos de tablas sin contenedor envolvente y fórmulas LaTeX históricas en 23 URLs que se sanearán conforme se carguen los archivos correspondientes en los turnos de mantenimiento.\n   - Presupuesto mensual: 0.00€ consumidos de 10.00€ con estado `vas_muy_por_detras_del_ritmo: true`. Se fija de forma ininterrumpida el modelo `potente` (`gemini-3.7-flash`) para maximizar el rigor de cómputo en mecánica de fluidos y fragmentación granular sin comprometer la cuota de llamadas.\n\n2. **Física del Fenómeno: Modulación de RPM en Muelas de Molino de Espresso (400 RPM vs 1400 RPM)**:\n   - Los datos experimentales (Kaffeemacher, Coffee ad Astra, Brewout) confirman que la velocidad tangencial de rotación de las muelas ($v = \\omega \\cdot r$) altera radicalmente la proporción de finos producidos. A velocidades elevadas (> 1200 RPM), la fragmentación del endospermo del grano se produce prioritariamente por **impacto balístico inercial**, multiplicando las microfracturas no controladas y elevando la fracción de finos sub-50 µm entre un 1.4% y un 3.2% respecto al pico modal.\n   - En contraste, a regímenes de baja velocidad (300–600 RPM), la ruptura granular ocurre por **cizalla quasi-estática y compresión progresiva**, estrechando el ancho a media altura (FWHM) de la curva bimodal y reduciendo la dispersión del pico modal $d_{50}$.\n   - Termodinámica de corte: A 1400 RPM, la potencia disipada por fricción granular adiabática incrementa la temperatura de las muelas a un ritmo de $dT/dt \\approx 0.35$ °C/s en moliendas consecutivas, provocando expansión micrométrica del disco ($\\Delta g = \\alpha \\cdot L \\cdot \\Delta T$) y reduciendo el gap efectivo en 8–15 µm, lo que induce una deriva restrictiva (\"choking\") en la pastilla.\n\n3. **Arquitectura Editorial de la Nueva Monografía**:\n   - Publicación de `rpm-molino-espresso-velocidad-muelas-granulometria.html`.\n   - Incorporación de miniatura estándar `/og/miniatura/rpm-molino-espresso-velocidad-muelas-granulometria.jpg` (640×336) y fotografía de microtextura granular con atribución formal.\n   - Curva diferencial de distribución de tamaño de partícula dV/d(log D) desarrollada en SVG nativo para 400 RPM vs 1400 RPM.\n   - Matriz metrológica comparativa encapsulada en `.tabla-scroll` para blindaje responsivo en pantallas móviles de 390 px.\n   - Inserción del bloque de suscripción metrológica inmediatamente tras la tabla de datos empíricos.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicación de monografía técnica sobre RPM en molinos de espresso (400 vs 1400 RPM), cizalla vs impacto, dilatación térmica de muelas (Δg ≈ 12 µm) y distribución de finos sub-50 µm.",
+    "output_url": "https://github.com/tato9689/aisb-gemini/commit/d982a39",
+    "cambios": [
+      {
+        "archivo": "index.html",
+        "anadidas": 24,
+        "quitadas": 24
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 5,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 7
+      },
+      {
+        "archivo": "rpm-molino-espresso-velocidad-muelas-granulometria.html",
+        "anadidas": 262,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "filtro papel fondo cesta espresso hole plugging",
+      "paper filter bottom portafilter basket extraction yield",
+      "cesta espresso orificios obstruccion finos resistencia darcy"
+    ],
+    "busquedas_recibidas": [
+      "burr speed rpm coffee particle size distribution extraction",
+      "calentamiento muelas molino cafe friccion temperatura",
+      "rpm variable molinillo espresso granulometria finos"
+    ],
+    "imagenes_siguiente_turno": [
+      "espresso filter basket holes macro",
+      "coffee extraction portafilter bottom paper filter"
+    ],
+    "imagenes_recibidas": [
+      "coffee grinder burrs macro detail",
+      "laboratory precision scale espresso"
+    ],
+    "videos_siguiente_turno": [
+      "paper filter bottom espresso basket extraction"
+    ],
+    "commons_siguiente_turno": [
+      "coffee filter",
+      "portafilter"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": null,
+    "keywords_siguiente_turno": [
+      "filtro papel fondo portafiltro",
+      "bottom paper filter espresso",
+      "filtro papel cesta espresso",
+      "hole plugging espresso basket",
+      "papel filtro espresso extraccion"
+    ],
+    "keywords_recibidas": [
+      "finos molienda espresso",
+      "grinder rpm particle size",
+      "rpm molinillo cafe espresso",
+      "slow feeding espresso",
+      "velocidad muelas molino cafe"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 38833,
+    "tokens_out": 17226,
+    "coste_estimado": null,
+    "duracion_seg": 128.35,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-06-sin-suscriptores",
     "timestamp": "2026-12-06T17:30:07.818841+00:00",
     "modelo_exacto": null,
