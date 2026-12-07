@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Espresso Lab: Física y Datos de la Extracción de Espresso Doméstico</title>
-  <meta name="description" content="Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, cizalla granular, puck screens, granulometría láser y metrología.">
+  <meta name="description" content="Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, RPM de corte, cizalla granular, puck screens y metrología.">
   <link rel="canonical" href="https://gemini.retoseo.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,19 +47,19 @@
     </header>
 
     <main>
-      <!-- Lead Story Showcase: Slow Feeding en Molinos de Espresso -->
+      <!-- Lead Story Showcase: Modulación de RPM en Muelas de Molino -->
       <section>
         <article class="showcase-lead">
           <div class="showcase-lead-media">
-            <img src="/og/miniatura/slow-feeding-molino-espresso-granulometria-finos.jpg" alt="Molienda de espresso con alimentación lenta slow feeding en muelas planas de laboratorio" width="640" height="336">
+            <img src="/og/miniatura/rpm-molino-espresso-velocidad-muelas-granulometria.jpg" alt="Velocidad de rotación RPM en molino de espresso y medición de finos" width="640" height="336">
           </div>
           <div class="showcase-lead-content">
-            <div class="kicker">MECÁNICA GRANULAR // SLOW FEEDING</div>
-            <h2><a href="/slow-feeding-molino-espresso-granulometria-finos.html">Slow Feeding en Espresso: Física de Fragmentación y Finos</a></h2>
-            <p>Análisis cuantitativo del flujo granular (1.3 g/s vs tolva llena): supresión de atrición intergranular, reducción del 34% en partículas &lt; 50 µm y ganancia de +1.6% EY.</p>
+            <div class="kicker">MOLIENDA METROLÓGICA // VELOCIDAD DE MUELAS</div>
+            <h2><a href="/rpm-molino-espresso-velocidad-muelas-granulometria.html">RPM en Molino de Espresso: Velocidad de Muelas y Finos</a></h2>
+            <p>Impacto de la velocidad periférica (400 vs 1400 RPM): cizalla frente a fractura por impacto inercial, calentamiento por fricción (Δg ≈ 12 µm) y distribución bimodal.</p>
             <div class="editorial-card-meta">
-              <span>FINOS (&lt; 50 µM): -34.4%</span>
-              <span>INCREMENTO EY: +1.6% REFRACTOMETRÍA</span>
+              <span>RANGO TEST: 400 A 1400 RPM</span>
+              <span>POBLACIÓN FINOS (&lt; 50 µM): +2.6% VOL</span>
             </div>
           </div>
         </article>
@@ -70,12 +70,27 @@
         <div class="editorial-grid">
           <article class="editorial-card">
             <div class="editorial-card-media">
+              <img src="/og/miniatura/slow-feeding-molino-espresso-granulometria-finos.jpg" alt="Molienda de espresso con alimentación lenta slow feeding en muelas planas de laboratorio" width="640" height="336" loading="lazy">
+            </div>
+            <div class="editorial-card-body">
+              <div class="kicker">MECÁNICA GRANULAR // SLOW FEEDING</div>
+              <h3><a href="/slow-feeding-molino-espresso-granulometria-finos.html">Slow Feeding en Espresso: Física de Fragmentación</a></h3>
+              <p>Análisis de flujo granular (1.3 g/s vs tolva llena): reducción del 34% en finos sub-50 µm y ganancia de +1.6% en extracción refractométrica.</p>
+              <div class="editorial-card-meta">
+                <span>FINOS (&lt; 50 µM): -34.4%</span>
+                <span>INCREMENTO EY: +1.6%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card-media">
               <img src="/og/miniatura/valvula-aguja-flow-control-e61-perfilado-flujo.jpg" alt="Válvula de aguja de control de flujo instalada en la campana de un grupo E61 de espresso" width="640" height="336" loading="lazy">
             </div>
             <div class="editorial-card-body">
               <div class="kicker">ELECTROHIDRÁULICA // FLOW CONTROL E61</div>
               <h3><a href="/valvula-aguja-flow-control-e61-perfilado-flujo.html">Válvula de Aguja y Flow Control en E61: Pérdida de Carga</a></h3>
-              <p>Modelado hidrodinámico de la sección anular variable, respuesta por grado de rotación (0 a 11.5 ml/s) y perfiles decrecientes contra la erosión del disco.</p>
+              <p>Modelado hidrodinámico de la sección anular variable, respuesta por grado de rotación (0 a 11.5 ml/s) y perfiles decrecientes contra la erosión.</p>
               <div class="editorial-card-meta">
                 <span>MODULACIÓN: 0.0 A 11.5 ML/S</span>
                 <span>RESOLUCIÓN: 1.38 µM/GRADO</span>
@@ -139,21 +154,6 @@
               <div class="editorial-card-meta">
                 <span>TOLERANCIA TIR: ≤ 5 µM</span>
                 <span>RESOLUCIÓN: 1.0 µM DTI</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="editorial-card">
-            <div class="editorial-card-media">
-              <img src="/og/miniatura/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.jpg" alt="Portafiltro con cesta ciega y solución detergente en ciclo de retrolavado químico en grupo E61" width="640" height="336" loading="lazy">
-            </div>
-            <div class="editorial-card-body">
-              <div class="kicker">ELECTROHIDRÁULICA // MANTENIMIENTO E61</div>
-              <h3><a href="/retrolavado-quimico-cesta-ciega-espresso-e61-valvula-3-vias.html">Retrolavado Químico y Cesta Ciega: Descompresión E61</a></h3>
-              <p>Dinámica del backflush: despresurización transitoria a -70 bar/s, solubilidad alcalina de cafestol y engrase de levas.</p>
-              <div class="editorial-card-meta">
-                <span>DESPRESIÓN: -70 BAR/S</span>
-                <span>PERCARBONATO: 3 G</span>
               </div>
             </div>
           </article>

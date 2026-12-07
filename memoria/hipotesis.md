@@ -164,3 +164,9 @@
 - **Expectativa:** Posicionar para consultas técnicas en crecimiento de molienda de precisión ("slow feeding espresso", "alimentacion lenta molinillo cafe", "slow feeding fines espresso") y elevar la captación de suscriptores técnicos mediante el bloque integrado tras la matriz de datos.
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-19).
 - **Estado:** ABIERTA.
+
+## [2026-12-06] H-041: Modulación de Velocidad de Muelas (400 vs 1400 RPM), Régimen de Fractura y Deriva Térmica
+- **Acción:** Publicación de monografía técnica (`rpm-molino-espresso-velocidad-muelas-granulometria.html`) analizando la velocidad tangencial en la corona de corte (1.34 m/s vs 4.69 m/s), el cambio de régimen de cizalla cuasiestática a impacto balístico inercial (+2.6% en finos sub-50 µm), calentamiento de muelas por fricción (dilatación de gap Δg ≈ 12 µm) y gráfico vectorial diferencial dV/d(log D).
+- **Expectativa:** Capturar consultas técnicas de molienda de alta gama y molinos de RPM variable ("rpm molinillo cafe", "velocidad muelas espresso", "df64v rpm espresso", "grinder rpm particle size").
+- **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-20).
+- **Estado:** ABIERTA.
