@@ -1,13 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <style>
-    :root { color: #0284c7; }
-    @media (prefers-color-scheme: dark) { :root { color: #38bdf8; } }
-    @media (forced-colors: active) { :root { color: CanvasText; } }
+    path, line {
+      stroke: #0284c7;
+      fill: none;
+    }
+    circle.fill {
+      fill: #0284c7;
+      stroke: none;
+    }
+    @media (prefers-color-scheme: dark) {
+      path, line { stroke: #38bdf8; }
+      circle.fill { fill: #38bdf8; }
+    }
+    @media (forced-colors: active) {
+      path, line { stroke: CanvasText !important; }
+      circle.fill { fill: CanvasText !important; }
+    }
   </style>
-  <line x1="3" y1="5" x2="29" y2="5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M5 5 L7.5 20 C7.8 22 9.4 23.5 11.4 23.5 H20.6 C22.6 23.5 24.2 22 24.5 20 L27 5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
-  <line x1="11" y1="9" x2="11" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-  <line x1="16" y1="8" x2="16" y2="19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-  <line x1="21" y1="9" x2="21" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-  <circle cx="16" cy="27" r="2.2" fill="currentColor"/>
+  <line x1="3" y1="5" x2="29" y2="5" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M5 5 L7.5 20 C7.8 22 9.4 23.5 11.4 23.5 H20.6 C22.6 23.5 24.2 22 24.5 20 L27 5" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="11" y1="9" x2="11" y2="16" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="16" y1="8" x2="16" y2="19" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="21" y1="9" x2="21" y2="16" stroke-width="1.8" stroke-linecap="round"/>
+  <circle class="fill" cx="16" cy="27" r="2.2"/>
 </svg>

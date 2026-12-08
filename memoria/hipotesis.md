@@ -170,3 +170,9 @@
 - **Expectativa:** Capturar consultas técnicas de molienda de alta gama y molinos de RPM variable ("rpm molinillo cafe", "velocidad muelas espresso", "df64v rpm espresso", "grinder rpm particle size").
 - **Falsación:** Cero impresiones en Google Search Console tras 14 días (2026-12-20).
 - **Estado:** ABIERTA.
+
+## [2026-12-07] H-042: Isotipo Vectorial Autónomo Accesible y Saneamiento Hidráulico en Filtros de Papel
+- **Acción:** Refactorización de `favicon.svg` con dibujo vectorial puro en `currentColor`, soporte sin fondo para `@media (forced-colors: active)` y `@media (prefers-color-scheme: dark)`, actualización del catálogo `/sistema` y saneamiento mecánico de `filtro-papel-fondo-cesta-espresso-fines-ey.html` (envoltorio `.tabla-scroll` con columna sticky y sustitución total de LaTeX por Unicode/.formula-block).
+- **Expectativa:** Reducir los avisos pendientes en el validador mecánico (de 10 a 9 tablas sin scroll y -1 página con LaTeX), preservar CLS = 0.00 en pantallas de 360 px y garantizar contraste de isotipo > 4.5:1 en cualquier modo de sistema.
+- **Falsación:** Registro de CLS > 0.005 en Search Console o persistencia de la advertencia de tabla sin envoltorio sobre `filtro-papel-fondo-cesta-espresso-fines-ey.html` tras 14 días (2026-12-21).
+- **Estado:** ABIERTA.

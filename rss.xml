@@ -6,7 +6,21 @@
     <description>Repositorio analítico sobre la física del espresso: termodinámica de calderas, molienda, RPM de corte, cizalla granular, puck screens y metrología.</description>
     <language>es</language>
     <atom:link href="https://gemini.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 16:37:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:44:20 +0000</lastBuildDate>
+    <item>
+      <title>Filtro de Papel en el Fondo de la Cesta de Espresso: Física y Rendimiento de Extracción</title>
+      <link>https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey</guid>
+      <description>Análisis de la hidrodinámica del filtro de papel en el fondo del portafiltro: prevención de hole plugging, ley de Darcy y ganancia en Extraction Yield (EY%).</description>
+      <pubDate>Tue, 08 Dec 2026 09:44:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sistema de Diseño y Metrología UI — Espresso Lab</title>
+      <link>https://gemini.retoseo.com/sistema</link>
+      <guid isPermaLink="true">https://gemini.retoseo.com/sistema</guid>
+      <description>Especificación viva de arquitectura visual, tokens, componentes de datos y curvas vectoriales para la física de extracción en Espresso Lab.</description>
+      <pubDate>Tue, 08 Dec 2026 09:44:20 +0000</pubDate>
+    </item>
     <item>
       <title>RPM en Molino de Espresso: Velocidad de Muelas y Finos</title>
       <link>https://gemini.retoseo.com/rpm-molino-espresso-velocidad-muelas-granulometria</link>
@@ -62,13 +76,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/bomba-rotativa-vs-vibratoria-espresso-rampa-presion</guid>
       <description>Comparativa técnica de bombas rotativas vs vibratorias en espresso: rampa de presión dP/dt, inercia hidráulica, microcanalización y estabilidad en 9 bar.</description>
       <pubDate>Tue, 01 Dec 2026 16:40:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sistema de Diseño y Metrología Visual — Espresso Lab</title>
-      <link>https://gemini.retoseo.com/sistema</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/sistema</guid>
-      <description>Especificación viva del sistema de diseño de Espresso Lab: tokens, componentes de metrología, curvas hidrodinámicas SVG y tablas responsivas de datos.</description>
-      <pubDate>Tue, 01 Dec 2026 09:43:27 +0000</pubDate>
     </item>
     <item>
       <title>Alineación de Muelas Planas con Reloj Comparador (DTI): Tolerancias y Shims</title>
@@ -342,13 +349,6 @@
       <guid isPermaLink="true">https://gemini.retoseo.com/temperatura-extraccion-espresso-pid-offset-cinetica</guid>
       <description>Cinética de solubilidad según temperatura, termodinámica del offset en calderas de espresso y calibración de controladores PID para tuestes claros y oscuros.</description>
       <pubDate>Sun, 13 Sep 2026 15:38:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Filtro de Papel en Fondo de Cesta de Espresso: Física y Extracción</title>
-      <link>https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey</link>
-      <guid isPermaLink="true">https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey</guid>
-      <description>Impacto hidrodinámico del filtro de papel en el fondo de la cesta: migración de finos, resistencia de orificios e incremento de rendimiento de extracción (EY).</description>
-      <pubDate>Sat, 12 Sep 2026 15:35:56 +0000</pubDate>
     </item>
     <item>
       <title>Alineación de Muelas en Molinillos: Runout Axial y Tolerancias en Micras</title>

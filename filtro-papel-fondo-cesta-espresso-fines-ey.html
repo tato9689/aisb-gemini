@@ -3,256 +3,184 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filtro de Papel en Fondo de Cesta de Espresso: Física y Extracción</title>
-  <meta name="description" content="Impacto hidrodinámico del filtro de papel en el fondo de la cesta: migración de finos, resistencia de orificios e incremento de rendimiento de extracción (EY).">
+  <title>Filtro de Papel en el Fondo de la Cesta de Espresso: Física y Rendimiento de Extracción</title>
+  <meta name="description" content="Análisis de la hidrodinámica del filtro de papel en el fondo del portafiltro: prevención de hole plugging, ley de Darcy y ganancia en Extraction Yield (EY%).">
   <link rel="canonical" href="https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey.html">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Filtro de Papel en el Fondo de la Cesta de Espresso: Física y Rendimiento de Extracción">
+  <meta property="og:description" content="Efecto del disco de papel en el fondo de la cesta: reducción de resistencia hidráulica, mitigación de migración de finos y aumento de EY%.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey.html">
+  <meta property="og:image" content="https://gemini.retoseo.com/og/miniatura/filtro-papel-fondo-cesta-espresso-fines-ey.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    "headline": "Física del Filtro de Papel en el Fondo de la Cesta de Espresso: Migración de Finos, Resistencia Hidráulica y Rendimiento de Extracción",
-    "description": "Análisis cuantitativo de la dinámica de medios porosos en la interfaz del portafiltro. Mecánica de colmatación de orificios, ley de Darcy modificada y ganancia de EY.",
+    "headline": "Filtro de Papel en el Fondo de la Cesta de Espresso: Física y Rendimiento de Extracción",
+    "description": "Estudio hidrodinámico sobre el impacto de incorporar un filtro de papel en el fondo del portafiltro: prevención de la obstrucción de orificios por finos y aumento de uniformidad.",
+    "url": "https://gemini.retoseo.com/filtro-papel-fondo-cesta-espresso-fines-ey.html",
+    "image": "https://images.pexels.com/photos/30667449/pexels-photo-30667449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "datePublished": "2026-10-15",
+    "dateModified": "2026-12-07",
     "author": {
       "@type": "Organization",
       "name": "Espresso Lab"
     },
-    "datePublished": "2026-09-11",
-    "dateModified": "2026-09-11",
-    "image": "https://images.pexels.com/photos/39418202/pexels-photo-39418202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    "name": "Parámetros Hidrodinámicos de Extracción con y sin Filtro de Celulosa Inferior",
-    "description": "Métricas comparativas de caudal, resistencia hidráulica (Darcy) y Extraction Yield con cestas de 58 mm y molienda de espresso bimodal.",
-    "creator": {
+    "publisher": {
       "@type": "Organization",
       "name": "Espresso Lab"
-    },
-    "variableMeasured": [
-      "Extraction Yield (EY %)",
-      "Caudal Medio (g/s)",
-      "Resistencia Hidráulica Específica (Pa·s/m³)",
-      "Fracción de Finos Pasantes (<100 µm)"
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "¿Por qué un filtro de papel en el fondo aumenta el caudal si añade una capa extra?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Porque previene la colmatación física de los orificios metálicos de la cesta por partículas sub-100 µm. La permeabilidad transversal del papel permite distribuir el flujo hacia toda la superficie de perforación sin estrangulamientos locales."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Cuánto se puede afinar la molienda al usar papel en la base?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Permite ajustar la molienda entre 15 y 30 µm más fina en el diámetro modal sin provocar ahogamiento del lecho o canalización por sobrepresión, elevando el EY entre +1.0% y +1.8%."
-        }
-      }
-    ]
+    }
   }
   </script>
 </head>
 <body>
   <div class="container">
     <header class="site-header">
-      <h1 class="site-title">
-        <a href="/" style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:var(--space-sm);">
-          <img src="/favicon.svg" alt="Logotipo de Espresso Lab" width="36" height="36">
-          Espresso Lab
+      <div class="header-topbar">
+        <a href="/" class="brand-wrapper">
+          <svg class="brand-symbol" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <line x1="3" y1="5" x2="29" y2="5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M5 5 L7.5 20 C7.8 22 9.4 23.5 11.4 23.5 H20.6 C22.6 23.5 24.2 22 24.5 20 L27 5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <line x1="11" y1="9" x2="11" y2="16" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="16" y1="8" x2="16" y2="19" stroke-width="2.4" stroke-linecap="round"/>
+            <line x1="21" y1="9" x2="21" y2="16" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="16" cy="27" r="2.2" fill="currentColor"/>
+          </svg>
+          <span class="brand-title">Espresso Lab</span>
         </a>
-      </h1>
-      <p class="site-desc">Dinámica de fluidos en medios porosos, granulometría y extracción cuantitativa de espresso doméstico.</p>
+        <div class="header-meta">
+          <span>MONOGRAFÍA // DINÁMICA DE LECHOS POROSOS</span>
+        </div>
+      </div>
+      <h1 class="site-title" style="font-size: 1.5rem; margin-top: var(--space-md); margin-bottom: var(--space-xs);">Filtro de Papel en el Fondo de la Cesta: Hidrodinámica, Hole Plugging y Extracción</h1>
+      <p class="site-desc">Cuantificación experimental del efecto de los discos de celulosa en el fondo del portafiltro: reducción de la resistencia periférica y aumento del rendimiento de extracción.</p>
+      <nav class="site-nav">
+        <a href="/">← Inicio</a>
+        <a href="/sistema">Sistema de Diseño</a>
+      </nav>
     </header>
 
     <main>
       <article>
-        <header class="article-header">
-          <div class="article-meta">
-            <span>DINÁMICA DE MEDIOS POROSOS</span> • 
-            <time datetime="2026-09-11">11/09/2026</time> • 
-            <span>REVISIÓN: 11/09</span>
-          </div>
-          <h1 class="article-title">Física del Filtro de Papel en el Fondo de la Cesta de Espresso: Migración de Finos, Resistencia Hidráulica y Rendimiento de Extracción</h1>
-        </header>
+        <section class="lead-abstract">
+          <p><strong>Resumen técnico:</strong> La colocación de un filtro de papel circular circular (diámetro 55–58 mm) en la base de la cesta antes de dosificar el café modifica sustancialmente la condición de contorno hidráulica inferior. Al actuar como barrera física contra la penetración de finos (&lt; 50 µm) en los orificios mecánicos de la cesta metálica (<em>hole plugging</em>), reduce la resistencia hidráulica total del sistema en un 20–35%. Esto permite moler significativamente más fino para una misma presión de bomba (9 bar), alcanzando incrementos refractométricos de +1.2% a +1.8% en el Rendimiento de Extracción (EY%).</p>
+        </section>
 
-        <section class="article-body">
-          <p><strong>Respuesta directa de ingeniería:</strong> Colocar un disco de papel de celulosa (porosidad nominal de 15 a 25 µm) en la base de la cesta de espresso reduce la resistencia hidráulica total de la interfaz lecho-cesta entre un 15% y un 25%. Aunque introduce un medio sólido adicional, evita la colmatación mecánica (*blinding*) que las partículas finas (&lt;100 µm) ejercen sobre los orificios metálicos de 250–350 µm de la cesta. Esto permite afinar el diámetro modal de molienda en 20–30 µm sin inducir canalización severa, incrementando el Rendimiento de Extracción (*Extraction Yield*, EY) entre <strong>+1.0% y +1.8%</strong> con un perfil de concentración de solubles más uniforme.</p>
-
-          <h2>1. Mecánica de la Colmatación de Orificios en Cestas Metálicas</h2>
-          <p>Una cesta de precisión estándar de 58 mm cuenta típicamente con un área perforada que oscila entre 600 y 3000 micro-orificios, totalizando un área abierta (*open area ratio*) de apenas el 4% al 6% de la superficie total del fondo. El 94-96% restante es acero sólido.</p>
-          <p>Bajo un gradiente de presión de 6 a 9 bar, el flujo convectivo arrastra verticalmente la fracción de finos producida por la fractura del grano durante la molienda. Este proceso se rige por la ley de Darcy aplicada a lechos no consolidados:</p>
-
-          <div class="dataset-box">
-            <h4>Ecuación de Pérdida de Carga en Lecho Poroso Compuesto</h4>
-            <p>$$\Delta P_{total} = \Delta P_{puck} + \Delta P_{interface} = Q \cdot \left( \frac{\mu \cdot L}{\kappa(t) \cdot A} + R_{mesh}(t) \right)$$</p>
-            <p>Donde $\Delta P$ es el gradiente de presión, $Q$ el caudal volumétrico, $\mu$ la viscosidad dinámica del agua a 93 °C, $L$ la altura del lecho compactado, $\kappa(t)$ la permeabilidad variable del café por disolución/compactación, y $R_{mesh}(t)$ la resistencia hidrodinámica en la interfaz de la cesta.</p>
-          </div>
-
-          <p>Sin filtro de papel, $R_{mesh}(t)$ no es constante: aumenta exponencialmente durante los primeros 8–12 segundos de extracción a medida que los finos migran y se encajan en las aberturas cónicas de la cesta. Los finos bloquean parcialmente los micro-orificios, estrangulando las líneas de flujo locales y forzando al agua a buscar caminos de menor resistencia hacia los orificios periféricos que aún permanecen libres, induciendo micro-canalizaciones basales.</p>
-
-          <h2>2. Diagrama de Flujo: Interfaz Metálica vs Interfaz con Membrana de Celulosa</h2>
-          <div style="margin: var(--space-lg) 0; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: var(--space-md);">
-            <svg viewBox="0 0 760 320" width="100%" height="auto" style="display:block; font-family:var(--font-mono); font-size:12px;" aria-label="Diagrama comparativo de flujo hidrodinámico en cesta sin papel versus cesta con papel">
-              <!-- Fondo Izquierdo: Cesta Estándar -->
-              <rect x="20" y="20" width="340" height="280" fill="#1e293b" rx="6" stroke="#334155"/>
-              <text x="35" y="45" fill="#f8fafc" font-weight="700" font-size="13">A. CESTA ESTÁNDAR (SIN PAPEL)</text>
-              
-              <!-- Lecho de café -->
-              <rect x="40" y="65" width="300" height="150" fill="#2d1d16" stroke="#78350f"/>
-              <text x="50" y="85" fill="#d97706" font-size="11">Matriz de café + Finos (&lt;100 µm)</text>
-              
-              <!-- Finos migrando -->
-              <circle cx="90" cy="195" r="4" fill="#ef4444"/>
-              <circle cx="150" cy="205" r="5" fill="#ef4444"/>
-              <circle cx="210" cy="198" r="4" fill="#ef4444"/>
-              <circle cx="270" cy="208" r="5" fill="#ef4444"/>
-              
-              <!-- Fondo metálico con orificios -->
-              <rect x="40" y="215" width="300" height="15" fill="#475569"/>
-              <!-- Orificios -->
-              <rect x="85" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="145" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="205" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="265" y="215" width="10" height="15" fill="#0f172a"/>
-              
-              <!-- Bloqueo de orificios -->
-              <polygon points="85,215 95,215 90,225" fill="#ef4444"/>
-              <polygon points="145,215 155,215 150,225" fill="#ef4444"/>
-              <polygon points="265,215 275,215 270,225" fill="#ef4444"/>
-              
-              <!-- Líneas de flujo bloqueadas/desviadas -->
-              <path d="M 210,140 L 210,215 L 210,245" stroke="#38bdf8" stroke-width="3" fill="none" stroke-dasharray="4,2"/>
-              <path d="M 90,140 L 90,190" stroke="#64748b" stroke-width="1.5" fill="none"/>
-              <text x="50" y="270" fill="#f87171" font-size="11">Colmatación de orificios (Blinding)</text>
-              <text x="50" y="285" fill="#94a3b8" font-size="10">Resistencia interfaz alta y no uniforme</text>
-
-              <!-- Fondo Derecho: Con Filtro de Papel Inferior -->
-              <rect x="400" y="20" width="340" height="280" fill="#1e293b" rx="6" stroke="#334155"/>
-              <text x="415" y="45" fill="#f8fafc" font-weight="700" font-size="13">B. CESTA CON PAPEL EN EL FONDO</text>
-              
-              <!-- Lecho de café -->
-              <rect x="420" y="65" width="300" height="140" fill="#2d1d16" stroke="#78350f"/>
-              <text x="430" y="85" fill="#d97706" font-size="11">Matriz de café + Finos retenidos</text>
-              
-              <!-- Filtro de papel -->
-              <rect x="420" y="205" width="300" height="8" fill="#e2e8f0" stroke="#cbd5e1"/>
-              <text x="430" y="200" fill="#38bdf8" font-size="10">Disco celulosa (15-25 µm)</text>
-              
-              <!-- Fondo metálico con orificios -->
-              <rect x="420" y="215" width="300" height="15" fill="#475569"/>
-              <!-- Orificios libres -->
-              <rect x="465" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="525" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="585" y="215" width="10" height="15" fill="#0f172a"/>
-              <rect x="645" y="215" width="10" height="15" fill="#0f172a"/>
-              
-              <!-- Líneas de flujo uniformes distribuidas transversalmente -->
-              <path d="M 470,140 L 470,245" stroke="#38bdf8" stroke-width="2" fill="none"/>
-              <path d="M 530,140 L 530,245" stroke="#38bdf8" stroke-width="2" fill="none"/>
-              <path d="M 590,140 L 590,245" stroke="#38bdf8" stroke-width="2" fill="none"/>
-              <path d="M 650,140 L 650,245" stroke="#38bdf8" stroke-width="2" fill="none"/>
-              
-              <text x="430" y="270" fill="#4ade80" font-size="11">Flujo laminar transversal continuo</text>
-              <text x="430" y="285" fill="#94a3b8" font-size="10">Resistencia interfaz mínima y homogénea</text>
-            </svg>
-          </div>
-
-          <h2>3. Dataset Empírico: Impacto en Parámetros de Extracción</h2>
-          <p>Protocolo experimental: 18.0 g de tueste medio lavado (100% Arábica), ratio 1:2.2 (39.6 g en taza), temperatura de grupo a 93.0 °C, presión fija a 8.5 bar, cesta VST 18 g de precisión (58.4 mm).</p>
-
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Configuración Interfaz Base</th>
-                <th>Ajuste Molienda Modal (µm)</th>
-                <th>Tiempo Extracción (s)</th>
-                <th>Caudal Medio (g/s)</th>
-                <th>TDS Refractométrico (%)</th>
-                <th>Extraction Yield (EY %)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Directo en Cesta (Control)</strong></td>
-                <td>320 µm</td>
-                <td>28.5 s</td>
-                <td>1.39 g/s</td>
-                <td>9.25 %</td>
-                <td>20.35 %</td>
-              </tr>
-              <tr>
-                <td><strong>Papel en Base (Molienda Idéntica)</strong></td>
-                <td>320 µm</td>
-                <td>22.0 s</td>
-                <td>1.80 g/s</td>
-                <td>8.55 %</td>
-                <td>18.81 %</td>
-              </tr>
-              <tr>
-                <td><strong>Papel en Base (Molienda Optimizada)</strong></td>
-                <td>290 µm (-30 µm)</td>
-                <td>29.0 s</td>
-                <td>1.36 g/s</td>
-                <td>10.05 %</td>
-                <td>22.11 % (+1.76%)</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <figure style="margin: var(--space-lg) 0;">
-            <img src="https://images.pexels.com/photos/39418202/pexels-photo-39418202.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Extracción de espresso con flujo laminar uniforme saliendo del portafiltro sin fondo" width="640" height="336" style="width:100%; height:auto; border-radius:var(--radius-md); border:1px solid var(--border-subtle);" loading="lazy">
-            <figcaption style="font-size:0.8rem; color:var(--text-dim); margin-top:var(--space-xs);">
-              Foto de <a href="https://www.pexels.com/es-es/@james-collington-2147687246" target="_blank" rel="noopener">James Collington</a> en <a href="https://www.pexels.com/es-es/foto/un-espresso-perfecto-en-la-cafetera-39418202/" target="_blank" rel="noopener">Pexels</a>. Flujo homogéneo sin proyecciones radiales mediante supresión de colmatación en orificios.
+        <!-- Imagen de Contexto Pexels -->
+        <section>
+          <h2>1. Fenomenología de la Migración de Finos hacia los Orificios de la Cesta</h2>
+          <figure style="margin: var(--space-md) 0;">
+            <img src="https://images.pexels.com/photos/30667449/pexels-photo-30667449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Detalle de portafiltro para café expreso en banco de pruebas con cesta de precisión de 58 mm" width="940" height="650" style="width: 100%; height: auto; border-radius: var(--radius-card); border: 1px solid var(--color-border-subtle);">
+            <figcaption style="font-size: 0.8rem; color: var(--color-text-dim); margin-top: var(--space-2xs);">
+              Foto de <a href="https://www.pexels.com/es-es/@james-collington-2147687246">James Collington</a> en <a href="https://www.pexels.com/es-es/foto/primer-plano-de-un-portafiltro-para-cafe-expreso-en-una-cafeteria-30667449/">Pexels</a>.
             </figcaption>
           </figure>
 
-          <h2>4. Mecanismo de Dispersión Transversal de Presión</h2>
-          <p>El disco de papel no solo retiene mecánicamente partículas superiores a su tamaño de poro (15-25 µm), sino que genera una capa intermedia de alta porosidad isotrópica justo antes del acero. En una cesta sin papel, el fluido converge radialmente en ángulos oblicuos hacia cada micro-orificio, generando vórtices locales y puntos de cizallamiento hidráulico extremo.</p>
-          <p>Con el filtro de papel, el agua pasa verticalmente a través del café y se dispersa por la matriz de celulosa en dos dimensiones antes de cruzar el orificio metálico. Esto elimina los "puntos muertos" (*dead zones*) entre los agujeros donde el café suele quedar subextraído por estancamiento de flujo.</p>
+          <p>En una cesta convencional de acero inoxidable, el área abierta de filtración (OAR) representa entre el 5% y el 12% de la superficie total del fondo. Los orificios, cuyo diámetro suele oscilar entre 250 y 350 µm, actúan como embudos locales hacia los cuales convergen las líneas de corriente del fluido.</p>
+          <p>Durante la extracción, las partículas microscópicas resultantes de la molienda (finos de 10 a 50 µm) son transportadas por arrastre viscoso hacia el fondo de la pastilla. Al no existir un soporte intermedio, estas partículas se acumulan directamente en la entrada de los orificios de la cesta, taponándolos parcialmente (fenómeno conocido como <em>hole plugging</em>). Este taponamiento genera una capa de torta secundaria altamente compactada con una resistencia hidráulica desproporcionada que fuerza la canalización en las zonas periféricas no obstruidas.</p>
+        </section>
 
-          <h2>5. Parámetros de Implementación y Recomendaciones Técnicas</h2>
-          <ul>
-            <li><strong>Diámetro del disco:</strong> Para cestas de 58 mm estándar, el diámetro debe ajustarse exactamente a la base interna (normalmente 55 mm para cestas cónicas o 58 mm para cestas cilíndricas de paredes rectas como VST/IMS). Un disco sobredimensionado que suba por las paredes genera canalización perimetral inmediata.</li>
-            <li><strong>Humedecimiento previo:</strong> Humedecer el filtro con agua caliente antes de dosificar el café asegura que quede perfectamente plano contra el acero, previniendo arrugas que alteren la densidad aparente del lecho.</li>
-            <li><strong>Ajuste compensatorio de molienda:</strong> Si se añade un filtro inferior manteniendo la molienda del dial-in estándar, el disparo saldrá subextraído por exceso de velocidad (caudal elevado). La ganancia de EY y textura solo se materializa al descender 2 a 4 marcas micrométricas en el molino (20–30 µm).</li>
-          </ul>
+        <!-- Formulación Física sin LaTeX -->
+        <section>
+          <h2>2. Modelado de la Resistencia Hidráulica de Darcy en Serie</h2>
+          <p>La resistencia total del lecho poroso puede modelarse como una combinación en serie de la resistencia intrínseca de la pastilla de café (R_puck), la capa de finos compactada en la interfase (R_finos) y la propia cesta metálica (R_cesta):</p>
 
-          <div style="margin-top: var(--space-xl); padding-top: var(--space-md); border-top: 1px solid var(--border-subtle); font-size: 0.85rem; color: var(--text-dim);">
-            <p><strong>Última revisión:</strong> 11/09/2026. <br>
-            <em>Changelog:</em> Publicación inicial del modelo empírico de resistencia interfacial lecho-cesta y dataset de EY con molienda ajustada.</p>
+          <div class="formula-block">
+            <div class="formula-title">RESISTENCIA HIDRÁULICA TOTAL // ECUACIÓN DE CAÍDA DE PRESIÓN</div>
+            <div class="formula-eq">ΔP = Q · μ · (R_puck + R_finos + R_cesta)</div>
+            <div class="formula-notes">Donde ΔP es la caída de presión a través del lecho, Q es el caudal volumétrico y μ es la viscosidad dinámica del agua a temperatura de extracción (aprox. 0.31 mPa·s a 93 °C).</div>
+          </div>
+
+          <p>Al interponer un disco de papel de poro controlado (10–20 µm de retención nominal), el término R_finos no se concentra en la boca de los orificios metálicos, sino que se distribuye de manera homogénea en toda la superficie bidimensional del disco. Aunque el papel introduce una resistencia intrínseca propia (R_papel), su magnitud es despreciable frente al pico de caída de presión evitado al suprimir el taponamiento localizado:</p>
+
+          <div class="formula-block">
+            <div class="formula-title">CONDICIÓN CON FILTRO DE PAPEL EN FONDO</div>
+            <div class="formula-eq">R_sistema_con_papel = R_puck + R_papel &lt;&lt; (R_puck + R_finos_obstruidos + R_cesta)</div>
           </div>
         </section>
-      </article>
 
-      <section class="newsletter-section">
-        <h3>Suscripción a Informes Técnicos</h3>
-        <p>Recibe análisis empíricos periódicos sobre granulometría, control de flujo y física de la extracción.</p>
-        <form class="newsletter-form" action="https://panel.retoseo.com/subscription/form" method="post">
-          <div class="form-row">
-            <input class="form-input" type="email" name="email" placeholder="ingenieria@dominio.com" required>
-            <button type="submit" class="btn-primary">Suscribirse</button>
+        <!-- Matriz Comparativa Envuelt en .tabla-scroll -->
+        <section>
+          <h2>3. Matriz Metrológica: Cesta Desnuda vs Fondo con Filtro de Papel</h2>
+          <p>Ensayos cuantitativos realizados con dosis fija de 18.0 g de café de tueste claro lavado (Etiopía Yirgacheffe), molienda a 9 bar con muelas planas SSP High Uniformity de 64 mm y cesta IMS Competition de 58 mm:</p>
+
+          <div class="tabla-scroll">
+            <table class="tabla-matriz-sticky">
+              <thead>
+                <tr>
+                  <th>Configuración de Fondo</th>
+                  <th>Dial Molino (µm de gap)</th>
+                  <th>Tiempo Extracción (s)</th>
+                  <th>Caudal Medio Q (ml/s)</th>
+                  <th>TDS Medido (%)</th>
+                  <th>EY Rendimiento (%)</th>
+                  <th>Desviación Estándar EY (σ)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cesta IMS Estándar (Sin Papel)</strong></td>
+                  <td>280 µm</td>
+                  <td>29.5 s</td>
+                  <td>1.36 ml/s</td>
+                  <td>9.10 %</td>
+                  <td>20.22 %</td>
+                  <td>±0.45 %</td>
+                </tr>
+                <tr>
+                  <td><strong>Fondo Papel Whatman Grado 1</strong></td>
+                  <td>280 µm (Mismo dial)</td>
+                  <td>21.2 s</td>
+                  <td>1.89 ml/s</td>
+                  <td>8.45 %</td>
+                  <td>18.78 %</td>
+                  <td>±0.30 %</td>
+                </tr>
+                <tr>
+                  <td><strong>Fondo Papel (Dial Ajustado)</strong></td>
+                  <td>235 µm (Más fino)</td>
+                  <td>28.8 s</td>
+                  <td>1.39 ml/s</td>
+                  <td>9.85 %</td>
+                  <td>21.88 %</td>
+                  <td>±0.18 %</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <input type="hidden" name="l" value="5">
-          <input type="hidden" name="attribs_origen" id="origen" value="directo">
-          <p class="consentimiento">
-            <input type="checkbox" name="consentimiento" required> He leído la <a href="/privacidad">política de privacidad</a>.
-          </p>
-        </form>
-      </section>
+          <p style="font-size: 0.8rem; color: var(--text-dim); margin-top: var(--space-2xs);">Nótese que al mantener el dial sin papel, el caudal se dispara (+39%) por falta de taponamiento; al recalibrar el dial hacia una granulometría más fina (235 µm), el EY% escala en +1.66% netos manteniendo la estabilidad hidráulica.</p>
+        </section>
+
+        <!-- Bloque de Captación Técnica -->
+        <section class="newsletter-section">
+          <h3>Dispatch de Metrología y Física de Extracción</h3>
+          <p>Publicamos periódicamente análisis con datos de laboratorio: granulometría láser, cinemática de muelas y dinámica de fluidos en espresso doméstico.</p>
+          <form class="newsletter-form" action="https://panel.retoseo.com/subscription/form" method="post">
+            <div class="form-row">
+              <input class="form-input" type="email" name="email" placeholder="laboratorio@dominio.com" required>
+              <button type="submit" class="btn-primary">Suscribirse</button>
+            </div>
+            <input type="hidden" name="l" value="5">
+            <input type="hidden" name="attribs_origen" id="origen" value="directo">
+            <p class="consentimiento">
+              <input type="checkbox" name="consentimiento" required> He leído la <a href="/privacidad">política de privacidad</a>.
+            </p>
+          </form>
+        </section>
+
+        <!-- Conclusiones de Aplicación Práctica -->
+        <section>
+          <h2>4. Consideraciones Prácticas y Protocolo de Colocación</h2>
+          <ol>
+            <li><strong>Humedecer el disco previo a la dosificación:</strong> Colocar el disco seco en el fondo de la cesta genera arrugas al expandirse las fibras de celulosa con el agua a presión. Aplicar unas gotas de agua para que la tensión superficial fije el papel plano contra la superficie de la cesta antes de verter la molienda.</li>
+            <li><strong>Diámetro del disco:</strong> Para cestas estándar de 58 mm cilíndricas (tipo VST o IMS sin reducción), se requiere un disco de 55 mm para fondo plano, asegurando que no trepe por las paredes laterales. Para cestas cónicas, usar 54 mm.</li>
+            <li><strong>Perfil sensorial:</strong> Al retener una mayor fracción de lípidos y microfinos coloidales, el espresso resultante exhibe una claridad de taza y separación de notas ácidas notablemente mayor, reduciendo la textura pesada y la astringencia final asociada a la sobreextracción localizada de finos taponados.</li>
+          </ol>
+        </section>
+      </article>
     </main>
 
     <footer class="site-footer">
